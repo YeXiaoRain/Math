@@ -6,7 +6,6 @@ categories:
 tags:
 - CheatSheet
 - 数学分析
-slug: Mathematical_analysis-cheatsheet
 ---
 
 # 函数

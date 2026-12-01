@@ -6,7 +6,6 @@ categories:
 tags:
 - 复分析
 - 椭圆函数
-slug: Complex_Analysis_7
 draft: true
 ---
 

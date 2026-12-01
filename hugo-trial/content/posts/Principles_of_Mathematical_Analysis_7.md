@@ -6,7 +6,6 @@ categories:
 tags:
 - 微积分
 - 数学分析
-slug: Principles_of_Mathematical_Analysis_7
 ---
 
 ## 函数序列与函数项级数 sequences and series of functions

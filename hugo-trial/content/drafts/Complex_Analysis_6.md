@@ -6,7 +6,6 @@ categories:
 tags:
 - 复分析
 - 共形映射和狄利克雷函问题
-slug: Complex_Analysis_6
 draft: true
 ---
 

@@ -6,7 +6,6 @@ categories:
 tags:
 - 微积分
 - 数学分析
-slug: Principles_of_Mathematical_Analysis_9
 ---
 
 ## 多元函数 functions of several variables

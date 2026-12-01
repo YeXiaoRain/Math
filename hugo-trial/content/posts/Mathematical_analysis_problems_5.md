@@ -6,7 +6,6 @@ categories:
 tags:
 - 题目
 - 数学分析
-slug: Mathematical_analysis_problems_5
 ---
 
 # 多元函数微分学 5

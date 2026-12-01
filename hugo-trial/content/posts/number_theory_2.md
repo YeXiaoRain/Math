@@ -13,7 +13,6 @@ tags:
 - Mobius变换
 - Mobius反演
 description: 1. 数论函数举例 2. Dirichlet 乘积 3. 可乘函数 4. 阶的估计 5. 广义Dirichlet乘积
-slug: number_theory_2
 ---
 
 ISBN 9787040364729

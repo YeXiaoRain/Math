@@ -5,7 +5,6 @@ categories:
 - 数论
 tags:
 - 数论
-slug: Wilson_s_theorem
 ---
 
 # 威尔逊定理

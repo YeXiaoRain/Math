@@ -9,7 +9,6 @@ tags:
 - 不变子空间
 - Hamiton-Cayley定理
 - Jordan标准型
-slug: Advanced_algebra_9
 ---
 
 视频 86-120

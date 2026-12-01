@@ -6,7 +6,6 @@ categories:
 tags:
 - 微积分
 - 数学分析
-slug: Principles_of_Mathematical_Analysis_10
 ---
 
 ## 微分形式的积分 integration of differential forms

@@ -13,7 +13,6 @@ tags:
 - 特征向量
 - 可对角化
 - 实对称矩阵
-slug: Advanced_algebra_5
 ---
 
 # 矩阵的相抵与相似

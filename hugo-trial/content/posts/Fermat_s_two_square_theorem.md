@@ -7,7 +7,6 @@ tags:
 - Fermat
 - 平方和定理
 description: Fermat's 两平方数定理:能被表示成平方和的奇素数是所有形如4k+1的奇素数
-slug: Fermat_s_two_square_theorem
 ---
 
 # 费马平方和 定理

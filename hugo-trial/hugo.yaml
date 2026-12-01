@@ -1,4 +1,4 @@
-baseURL: "http://192.168.101.10:5000/Math/"
+baseURL: "https://yexiaorain.github.io/Math/"
 languageCode: zh-cn
 defaultContentLanguage: zh
 title: "YeXiaoRain's Math"
@@ -14,8 +14,18 @@ taxonomies:
   category: categories
   tag: tags
 
-permalinks:
-  posts: "/:slug/"
+module:
+  mounts:
+    # 文章以 content/posts 为根，URL 直接取相对路径
+    - source: content/posts
+      target: content
+    # 草稿与正式文章物理分离；draft: true 保证生产构建不输出
+    - source: content/drafts
+      target: content
+    - source: content/archives
+      target: content/archives
+    - source: content/search.md
+      target: content/search.md
 
 mediaTypes:
   application/atom+xml:

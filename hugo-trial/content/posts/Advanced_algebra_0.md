@@ -5,7 +5,6 @@ categories:
 - 高等代数
 tags:
 - 高等代数
-slug: Advanced_algebra_0
 ---
 
 ISBN 978-7-302-22518-8

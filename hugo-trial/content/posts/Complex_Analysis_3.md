@@ -6,7 +6,6 @@ categories:
 tags:
 - 复分析
 - 作为映射的解析函数
-slug: Complex_Analysis_3
 ---
 
 # 第3章 作为映射的解析函数 Analytic functions as mappings

@@ -5,7 +5,6 @@ categories:
 - 生活
 tags:
 - 生活
-slug: Math_in_real_life
 draft: true
 ---
 

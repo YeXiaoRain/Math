@@ -5,7 +5,6 @@ categories:
 - 魔方
 tags:
 - 魔方
-slug: rubicks_cube
 ---
 
 # 魔方

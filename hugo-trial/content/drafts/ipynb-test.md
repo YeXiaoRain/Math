@@ -5,7 +5,6 @@ categories:
 - 测试
 tags:
 - ipynb
-slug: ipynb-test
 draft: true
 ---
 

@@ -9,7 +9,6 @@ tags:
 - 直和
 - 线性空间同构
 - 商空间
-slug: Advanced_algebra_8
 ---
 
 视频 42-54 

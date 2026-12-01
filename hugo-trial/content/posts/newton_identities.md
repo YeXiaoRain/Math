@@ -7,7 +7,6 @@ tags:
 - 线性代数
 - newton_identities
 - 高等代数
-slug: newton_identities
 ---
 
 # 问题

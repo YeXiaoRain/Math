@@ -6,7 +6,6 @@ categories:
 tags:
 - 高等代数
 - rref
-slug: Advanced_algebra_1
 ---
 
 # 第1章 线性方程组的解法

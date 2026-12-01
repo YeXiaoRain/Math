@@ -8,7 +8,6 @@ tags:
 - 二次型
 - 矩阵的合同
 - 正定矩阵
-slug: Advanced_algebra_6
 ---
 
 # 二次型，矩阵的合同

@@ -6,7 +6,6 @@ categories:
 tags:
 - 题目
 - 数学分析
-slug: Mathematical_analysis_problems_2
 ---
 
 # 一元函数微分学 2

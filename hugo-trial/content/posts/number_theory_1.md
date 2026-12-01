@@ -14,7 +14,6 @@ tags:
 - Beatty’s theorem
 - Legendre’s formula
 description: 1. 整除，带余数除法 2. 最大公约数,最小公倍数 3. 辗转相除法 4.一次不定方程 5. 函数[x], {x}
-slug: number_theory_1
 ---
 
 ISBN 9787040364729

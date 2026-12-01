@@ -4,7 +4,7 @@
   <h1>{{ .Title }}</h1>
 </header>
 
-{{- $pages := where site.RegularPages "Type" "in" site.Params.mainSections }}
+{{- $pages := where site.RegularPages "Type" "!=" "search" }}
 {{- $paginator := .Paginate $pages }}
 
 <div class="archive-list">

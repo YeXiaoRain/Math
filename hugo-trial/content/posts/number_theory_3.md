@@ -15,7 +15,6 @@ tags:
 - L(x)
 description: 1.函数$\pi(x)$ 2.Chebyshev定理 3.函数$\omega(n)$与$\Omega(n)$ 4.Bertrand 假设
   5.函数M(x) 6.函数L(x)
-slug: number_theory_3
 ---
 
 ISBN 9787040364729

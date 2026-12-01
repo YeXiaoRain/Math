@@ -5,7 +5,6 @@ categories:
 - 数学分析
 tags:
 - 微积分
-slug: the_calculus_lifesaver
 ---
 
 isbn 978711543559

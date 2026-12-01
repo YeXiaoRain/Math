@@ -6,7 +6,6 @@ categories:
 tags:
 - 微积分
 - 数学分析
-slug: the_real_analysis_lifesaver
 ---
 
 isbn 9787115543844

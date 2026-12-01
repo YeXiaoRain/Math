@@ -12,7 +12,6 @@ tags:
 - 酉空间
 - 酉变换
 - Hermite变换
-slug: Advanced_algebra_10
 ---
 
 视频121-144

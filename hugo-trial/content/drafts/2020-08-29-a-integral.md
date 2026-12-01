@@ -5,7 +5,6 @@ categories:
 - 数学分析
 tags:
 - \integral
-slug: 2020-08-29-a-integral
 draft: true
 ---
 

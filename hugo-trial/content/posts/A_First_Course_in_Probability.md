@@ -5,7 +5,6 @@ categories:
 - 概率论
 tags:
 - 概率论
-slug: A_First_Course_in_Probability
 ---
 
 前置知识：微积分

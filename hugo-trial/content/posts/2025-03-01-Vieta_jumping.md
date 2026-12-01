@@ -6,7 +6,6 @@ categories:
 tags:
 - 数论
 description: 1988imop6
-slug: 2025-03-01-Vieta_jumping
 ---
 
 # 题目

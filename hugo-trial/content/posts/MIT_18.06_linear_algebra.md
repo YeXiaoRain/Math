@@ -6,7 +6,6 @@ categories:
 tags:
 - 线性代数
 - MIT
-slug: MIT_18.06_linear_algebra
 ---
 
 # MIT 线性代数公开课

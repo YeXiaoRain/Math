@@ -8,7 +8,6 @@ tags:
 - 向量空间
 - 线性空间
 - 矩阵的秩
-slug: Advanced_algebra_3
 ---
 
 # n维向量空间$K^n$

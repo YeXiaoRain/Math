@@ -9,7 +9,6 @@ tags:
 - 可逆矩阵
 - BInet-Cauthy
 - 分块矩阵
-slug: Advanced_algebra_4
 ---
 
 # 矩阵的运算

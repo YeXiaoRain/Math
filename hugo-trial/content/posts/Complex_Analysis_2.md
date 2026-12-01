@@ -6,7 +6,6 @@ categories:
 tags:
 - 复分析
 - 复函数
-slug: Complex_Analysis_2
 ---
 
 # 2. 复函数 complex functions

@@ -7,7 +7,6 @@ tags:
 - 高等代数
 - 克莱姆法则
 - 行列式
-slug: Advanced_algebra_2
 ---
 
 # 第2章 行列式

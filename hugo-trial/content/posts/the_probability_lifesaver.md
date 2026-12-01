@@ -5,7 +5,6 @@ categories:
 - 概率论
 tags:
 - 概率论
-slug: the_probability_lifesaver
 ---
 
 前置知识：微积分， 看了下有些结论需要依赖复分析的结果

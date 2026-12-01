@@ -6,7 +6,6 @@ categories:
 tags:
 - 微积分
 - 数学分析
-slug: Principles_of_Mathematical_Analysis_6
 ---
 
 ## Riemann-Stieltjes 积分integral

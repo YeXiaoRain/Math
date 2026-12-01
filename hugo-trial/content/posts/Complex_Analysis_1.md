@@ -6,7 +6,6 @@ categories:
 tags:
 - 复分析
 - 复数
-slug: Complex_Analysis_1
 ---
 
 isbn

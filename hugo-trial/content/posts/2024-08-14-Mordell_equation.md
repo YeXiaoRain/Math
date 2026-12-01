@@ -7,7 +7,6 @@ tags:
 - Mordell_s_equation
 - 数论
 description: 来自2009年初中数学竞赛的一道题
-slug: 2024-08-14-Mordell_equation
 ---
 
 # 题目

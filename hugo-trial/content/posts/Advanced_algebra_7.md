@@ -7,7 +7,6 @@ tags:
 - 高等代数
 - 多项式环
 - 结式
-slug: Advanced_algebra_7
 ---
 
 视频066-085
