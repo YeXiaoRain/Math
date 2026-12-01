@@ -1,10 +1,15 @@
 .DS_Store
 Thumbs.db
-db.json
 *.log
-node_modules/
+
+# Hugo
 public/
-.deploy*/
-_multiconfig.yml
+resources/
+.hugo_build.lock
+
+# 本地工具
+.bin/
+
+# 编辑器
 .idea/*
 .obsidian
