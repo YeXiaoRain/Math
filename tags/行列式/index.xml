@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>行列式 on YeXiaoRain's Math</title><link>https://yexiaorain.github.io/Math/tags/%E8%A1%8C%E5%88%97%E5%BC%8F/</link><description>Recent content in 行列式 on YeXiaoRain's Math</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Fri, 12 Aug 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://yexiaorain.github.io/Math/tags/%E8%A1%8C%E5%88%97%E5%BC%8F/index.xml" rel="self" type="application/rss+xml"/><item><title>高等代数 二 行列式</title><link>https://yexiaorain.github.io/Math/Advanced_algebra_2/</link><pubDate>Fri, 12 Aug 2022 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Advanced_algebra_2/</guid><description>&lt;h1 id="第2章-行列式"&gt;第2章 行列式&lt;/h1&gt;
+&lt;p&gt;视频 p8~p18&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;希望不做消元探索矩阵性质&lt;/li&gt;
+&lt;li&gt;考虑2阶矩阵有唯一解充要, 定义行列式代数表达式和符号记法&lt;/li&gt;
+&lt;li&gt;从2阶拓展到n阶的表达式定义和符号技法(n元排列知识,交换操作与逆序对性质)&lt;/li&gt;
+&lt;li&gt;相关性质研究(转置,交换,倍数一行, 倍数一行加到另一行上)&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="为什么要行列式"&gt;为什么要行列式&lt;/h2&gt;
+&lt;p&gt;在没有行列式时, 只有对方程组的系数矩阵消元以后,才知道解的情况, 期望不需要处理矩阵,就能知道相关性质&lt;/p&gt;</description></item></channel></rss>

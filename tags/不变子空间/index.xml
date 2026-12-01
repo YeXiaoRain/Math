@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>不变子空间 on YeXiaoRain's Math</title><link>https://yexiaorain.github.io/Math/tags/%E4%B8%8D%E5%8F%98%E5%AD%90%E7%A9%BA%E9%97%B4/</link><description>Recent content in 不变子空间 on YeXiaoRain's Math</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Fri, 19 Aug 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://yexiaorain.github.io/Math/tags/%E4%B8%8D%E5%8F%98%E5%AD%90%E7%A9%BA%E9%97%B4/index.xml" rel="self" type="application/rss+xml"/><item><title>高等代数 九 线性空间</title><link>https://yexiaorain.github.io/Math/Advanced_algebra_9/</link><pubDate>Fri, 19 Aug 2022 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Advanced_algebra_9/</guid><description>&lt;p&gt;视频 86-120&lt;/p&gt;
+&lt;h1 id="线性映射"&gt;线性映射&lt;/h1&gt;
+&lt;ol&gt;
+&lt;li&gt;研究 线性映射的运算： 线性映射作为映射，可以做乘法运算，乘积仍是线性映射，还可以定义线性映射的加法和纯法&lt;/li&gt;
+&lt;li&gt;研究 线 线性映射的整体结构： 线性映射的运算，域F上 V到V&amp;rsquo;的所有线性映射组成的集合，记作Hom(V,V&amp;rsquo;), 对于线性映射的加法和纯量乘法，成为域F上的一个线性空间，V上所有线性变换组成的集合Hom(V,V) （自身到自身） 即是域F上的线性空间，又是一个有单位元的环&lt;/li&gt;
+&lt;li&gt;研究线性映射的 核 与 象， V到V&amp;rsquo;的线性映射A的核 Ker A是一V的一个子空间，A的象Im A是V&amp;rsquo;的一个子空间. 线性映射A的核Ker A可以用来研究线性空间V的结构&lt;/li&gt;
+&lt;li&gt;研究线性映射和线性变换的矩阵表示。&lt;/li&gt;
+&lt;li&gt;V上的线性函数以及V的对偶空间V&amp;rsquo; (他是V上所有线性函数组成的线性空间)&lt;/li&gt;
+&lt;/ol&gt;</description></item></channel></rss>

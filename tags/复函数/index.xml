@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>复函数 on YeXiaoRain's Math</title><link>https://yexiaorain.github.io/Math/tags/%E5%A4%8D%E5%87%BD%E6%95%B0/</link><description>Recent content in 复函数 on YeXiaoRain's Math</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Tue, 08 Apr 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://yexiaorain.github.io/Math/tags/%E5%A4%8D%E5%87%BD%E6%95%B0/index.xml" rel="self" type="application/rss+xml"/><item><title>LarsVAhlfors 复分析 2 复函数</title><link>https://yexiaorain.github.io/Math/Complex_Analysis_2/</link><pubDate>Tue, 08 Apr 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Complex_Analysis_2/</guid><description>&lt;h1 id="2-复函数-complex-functions"&gt;2. 复函数 complex functions&lt;/h1&gt;
+&lt;h2 id="21-解析函数的概念-introduction-to-the-concept-of-analytic-function"&gt;2.1 解析函数的概念 introduction to the concept of analytic function&lt;/h2&gt;
+&lt;p&gt;只有解析analytic函数 或 全纯holomorphic函数可以自由的进行微分和积分&lt;/p&gt;
+&lt;p&gt;考虑&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;实变量 实函数&lt;/li&gt;
+&lt;li&gt;复变量 实函数&lt;/li&gt;
+&lt;li&gt;复变量 复函数&lt;/li&gt;
+&lt;li&gt;实变量 复函数&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;每个函数都定义在一个开集上&lt;/p&gt;</description></item></channel></rss>

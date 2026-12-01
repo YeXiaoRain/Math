@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>代数 on YeXiaoRain's Math</title><link>https://yexiaorain.github.io/Math/categories/%E4%BB%A3%E6%95%B0/</link><description>Recent content in 代数 on YeXiaoRain's Math</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Mon, 21 Oct 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://yexiaorain.github.io/Math/categories/%E4%BB%A3%E6%95%B0/index.xml" rel="self" type="application/rss+xml"/><item><title>牛顿恒等式</title><link>https://yexiaorain.github.io/Math/newton_identities/</link><pubDate>Mon, 21 Oct 2024 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/newton_identities/</guid><description>&lt;h1 id="问题"&gt;问题&lt;/h1&gt;
+&lt;p&gt;TLDR: 更系统的内容 在 高等代数 7.10 多项式环-对称多项式&lt;/p&gt;
+&lt;h2 id="问题1"&gt;问题1&lt;/h2&gt;
+&lt;p&gt;$x=1$&lt;/p&gt;
+&lt;p&gt;$x^2=?$&lt;/p&gt;
+&lt;p&gt;$x^m=?, m \ge 1, m \in \mathbb{Z}$&lt;/p&gt;
+&lt;h2 id="问题2"&gt;问题2&lt;/h2&gt;
+&lt;p&gt;$x+y=1$&lt;/p&gt;
+&lt;p&gt;$x^2+y^2=2$&lt;/p&gt;
+&lt;p&gt;$x^3+y^3=?$&lt;/p&gt;
+&lt;p&gt;$x^m+y^m=?, m \ge 2, m \in \mathbb{Z}$&lt;/p&gt;
+&lt;h2 id="问题3"&gt;问题3&lt;/h2&gt;
+&lt;p&gt;$x+y+z=1$&lt;/p&gt;
+&lt;p&gt;$x^2+y^2+z^2=2$&lt;/p&gt;
+&lt;p&gt;$x^3+y^3+z^3=3$&lt;/p&gt;
+&lt;p&gt;$x^4+y^4+z^4=?$&lt;/p&gt;
+&lt;p&gt;$x^m+y^m+z^m=?, m \ge 3, m \in \mathbb{Z}$&lt;/p&gt;
+&lt;h2 id="问题n"&gt;问题n&lt;/h2&gt;
+&lt;p&gt;$\sum_{i=0}^n x_i=1$&lt;/p&gt;
+&lt;p&gt;$\sum_{i=0}^n x_i^2=2$&lt;/p&gt;
+&lt;p&gt;$\cdots$&lt;/p&gt;
+&lt;p&gt;$\sum_{i=0}^n x_i^n=n$&lt;/p&gt;
+&lt;p&gt;$\sum_{i=0}^n x_i^{n+1}=?$&lt;/p&gt;
+&lt;p&gt;$\sum_{i=0}^n x_i^{m}=?, m \ge n, m \in \mathbb{Z}$&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;TLDR&lt;/p&gt;
+&lt;p&gt;例如3阶 已知&lt;/p&gt;
+&lt;p&gt;$S_i=x^i+y^i+z^i$&lt;/p&gt;
+&lt;p&gt;$c_0=n$&lt;/p&gt;
+&lt;p&gt;$\displaystyle c_k=-\frac{\sum_{i=1}^k S_i c_{k-i}}{k}, k\le n$&lt;/p&gt;
+&lt;p&gt;例如 3阶 $X=[-\frac{c_1}{c_0},-\frac{c_2}{c_0},-\frac{c_3}{c_0};1,0,0;0,1,0]$&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-fallback" data-lang="fallback"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;[V,D]=eig(X) % D是对角特征值矩阵，V是特征向量对应位置组成的矩阵
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;$x^k+y^k+z^k = S_k = [1;0;0] * V * D^{k-3} * V^{-1} * [3;2;1]$&lt;/p&gt;</description></item></channel></rss>

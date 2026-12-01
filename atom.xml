@@ -1,648 +1,148 @@
-<?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
-  <title>YeXiaoRain&#39;s Math</title>
-  <icon>https://yexiaorain.github.io/Math/icon.png</icon>
-  
-  <link href="https://yexiaorain.github.io/Math/atom.xml" rel="self"/>
-  
-  <link href="https://yexiaorain.github.io/Math/"/>
-  <updated>2025-12-30T16:35:40.617Z</updated>
-  <id>https://yexiaorain.github.io/Math/</id>
-  
-  <author>
-    <name>YeXiaoRain</name>
-    
-  </author>
-  
-  <generator uri="https://hexo.io/">Hexo</generator>
-  
-  <entry>
-    <title>LarsVAhlfors 复分析 4 复积分</title>
-    <link href="https://yexiaorain.github.io/Math/Complex_Analysis_4/"/>
-    <id>https://yexiaorain.github.io/Math/Complex_Analysis_4/</id>
-    <published>2025-04-21T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.617Z</updated>
-    
-    
-    <summary type="html">&lt;h1 id=&quot;4-复积分-Complex-Integration&quot;&gt;&lt;a href=&quot;#4-复积分-Complex-Integration&quot; class=&quot;headerlink&quot; title=&quot;4 复积分 Complex Integration&quot;&gt;&lt;/a&gt;4 复积分 Complex Integration&lt;/h1&gt;&lt;h2 id=&quot;4-1-基本定理-Fundamental-Theorems&quot;&gt;&lt;a href=&quot;#4-1-基本定理-Fundamental-Theorems&quot; class=&quot;headerlink&quot; title=&quot;4.1 基本定理 Fundamental Theorems&quot;&gt;&lt;/a&gt;4.1 基本定理 Fundamental Theorems&lt;/h2&gt;&lt;p&gt;解析函数的许多重要性质不用复积分是很难证明的。举例来说，不借助复积分或等价工具，要证明一个解析函数的导数是连续的，或证明高阶导数存在，仅在最近才成为可能。当前，至少可以说，不用积分的证明比经典证明要困难得多&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;R. L. Plunkett 不用积分证明了导数的连续性（Bull. Am. Math. Soc. 65, 1959）。E. H. Connell 和 P. Porcelli 证明了所有导数的存在（Bull. Am. Math. Soc. 67, 1961）。这两个证明都依赖 G. T. Whyburn 的一个拓扑定理。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;正像在实变量的情形中一样，我们仍区分开定积分和不定积分。不定积分是一个函数，它的导数等于一个域内的已知解析函数。在许多初等情形中，不定积分可以从已知求导公式的反演求得。定积分是在可微弧或分段可微弧上进行的，并不限于解析函数。它们可以用实积分定义中类似的极限法来定义。实际上，我们将应用实积分来定义复定积分。这就使我们可以不必重复作存在性的证明，因为它基本上和实变量的情形相同。读者应对实连续函数的定积分理论十分熟悉。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="复分析" scheme="https://yexiaorain.github.io/Math/categories/%E5%A4%8D%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="复分析" scheme="https://yexiaorain.github.io/Math/tags/%E5%A4%8D%E5%88%86%E6%9E%90/"/>
-    
-    <category term="复积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%A4%8D%E7%A7%AF%E5%88%86/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>LarsVAhlfors 复分析 3 作为映射的解析函数</title>
-    <link href="https://yexiaorain.github.io/Math/Complex_Analysis_3/"/>
-    <id>https://yexiaorain.github.io/Math/Complex_Analysis_3/</id>
-    <published>2025-04-14T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.616Z</updated>
-    
-    
-    <summary type="html">&lt;h1 id=&quot;第3章-作为映射的解析函数-Analytic-functions-as-mappings&quot;&gt;&lt;a href=&quot;#第3章-作为映射的解析函数-Analytic-functions-as-mappings&quot; class=&quot;headerlink&quot; title=&quot;第3章 作为映射的解析函数 Analytic functions as mappings&quot;&gt;&lt;/a&gt;第3章 作为映射的解析函数 Analytic functions as mappings&lt;/h1&gt;&lt;p&gt;函数 $w&amp;#x3D;f(z)$ 可以看成是一个映射，它把点 $z$ 用它的象 $w$ 表示。本章的目的是以初等方式研究解析函数所规定的映射的一些特殊性质。&lt;/p&gt;
-&lt;p&gt;为了实现这一计划，需要推导出一些具有普遍性的基础概念，否则势必被迫引入许多特定的定义，而它们之间的相互关系却是不易辨清的。由于现在的学生在早期阶段就接受抽象和普遍性的教育，所以无须多说。但是，提出这样的警告可能较为恰当，即最大程度的普遍性不应当成为目的&lt;/p&gt;
-&lt;p&gt;在3.1节，我们将介绍点集拓扑和度量空间的一些基础知识。由于我们只涉及研究解析函数所必需的一些基本性质，所以不需作更深入的讨论。如果读者认为自己已经完全熟悉了这部分内容，那就只需读一下专门术语就可以了。&lt;/p&gt;
-&lt;p&gt;作者认为：要熟练地研究解析函数，既需要几何直觉，又需要计算技巧。为此，在与3.1节仅有较少联系的3.2、3.3节中，特意通过详细研究一些初等映射来讨论几何直觉。同时我们将几何图像作为推理的指南而不是推理的基础，由此尝试培养严密的几何思维。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="复分析" scheme="https://yexiaorain.github.io/Math/categories/%E5%A4%8D%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="复分析" scheme="https://yexiaorain.github.io/Math/tags/%E5%A4%8D%E5%88%86%E6%9E%90/"/>
-    
-    <category term="作为映射的解析函数" scheme="https://yexiaorain.github.io/Math/tags/%E4%BD%9C%E4%B8%BA%E6%98%A0%E5%B0%84%E7%9A%84%E8%A7%A3%E6%9E%90%E5%87%BD%E6%95%B0/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>LarsVAhlfors 复分析 2 复函数</title>
-    <link href="https://yexiaorain.github.io/Math/Complex_Analysis_2/"/>
-    <id>https://yexiaorain.github.io/Math/Complex_Analysis_2/</id>
-    <published>2025-04-07T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.615Z</updated>
-    
-    
-    <summary type="html">&lt;h1 id=&quot;2-复函数-complex-functions&quot;&gt;&lt;a href=&quot;#2-复函数-complex-functions&quot; class=&quot;headerlink&quot; title=&quot;2. 复函数 complex functions&quot;&gt;&lt;/a&gt;2. 复函数 complex functions&lt;/h1&gt;&lt;h2 id=&quot;2-1-解析函数的概念-introduction-to-the-concept-of-analytic-function&quot;&gt;&lt;a href=&quot;#2-1-解析函数的概念-introduction-to-the-concept-of-analytic-function&quot; class=&quot;headerlink&quot; title=&quot;2.1 解析函数的概念 introduction to the concept of analytic function&quot;&gt;&lt;/a&gt;2.1 解析函数的概念 introduction to the concept of analytic function&lt;/h2&gt;&lt;p&gt;只有解析analytic函数 或 全纯holomorphic函数可以自由的进行微分和积分&lt;/p&gt;
-&lt;p&gt;考虑&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;实变量 实函数&lt;/li&gt;
-&lt;li&gt;复变量 实函数&lt;/li&gt;
-&lt;li&gt;复变量 复函数&lt;/li&gt;
-&lt;li&gt;实变量 复函数&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;每个函数都定义在一个开集上&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="复分析" scheme="https://yexiaorain.github.io/Math/categories/%E5%A4%8D%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="复分析" scheme="https://yexiaorain.github.io/Math/tags/%E5%A4%8D%E5%88%86%E6%9E%90/"/>
-    
-    <category term="复函数" scheme="https://yexiaorain.github.io/Math/tags/%E5%A4%8D%E5%87%BD%E6%95%B0/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>LarsVAhlfors 复分析 1 复数</title>
-    <link href="https://yexiaorain.github.io/Math/Complex_Analysis_1/"/>
-    <id>https://yexiaorain.github.io/Math/Complex_Analysis_1/</id>
-    <published>2025-03-31T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.615Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;isbn&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;p&gt;中文 9787111703365&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;英文 9787111701026&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href=&quot;#%E5%A4%8D%E6%95%B0-complex-numbers&quot;&gt;复数 complex numbers&lt;/a&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;#%E5%A4%8D%E6%95%B0%E4%BB%A3%E6%95%B0-the-algebra-of-complex-numbers&quot;&gt;复数代数 the algebra of complex numbers&lt;/a&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;#%E7%AE%97%E6%9C%AF%E8%BF%90%E7%AE%97-arithmetric-operations&quot;&gt;算术运算 Arithmetric Operations&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;#%E5%B9%B3%E6%96%B9%E6%A0%B9-square-roots&quot;&gt;平方根 Square Roots&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;#%E5%90%88%E7%90%86%E6%80%A7-justification&quot;&gt;合理性 Justification&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;#%E5%85%B1%E8%BD%AD%E5%92%8C%E7%BB%9D%E5%AF%B9%E5%80%BC-conjugation-absolute-value&quot;&gt;共轭和绝对值 Conjugation, Absolute Value&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;#%E4%B8%8D%E7%AD%89%E5%BC%8F-inequalities&quot;&gt;不等式 Inequalities&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;#%E5%A4%8D%E6%95%B0%E7%9A%84%E5%87%A0%E4%BD%95%E8%A1%A8%E7%A4%BA-the-geometric-representation-of-complex-numbers&quot;&gt;复数的几何表示 the geometric representation of Complex Numbers&lt;/a&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;#%E5%87%A0%E4%BD%95%E5%8A%A0%E6%B3%95%E5%92%8C%E5%87%A0%E4%BD%95%E4%B9%98%E6%B3%95-geometric-addition-and-multiplication&quot;&gt;几何加法和几何乘法 Geometric Addition and Multiplication&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;#%E4%BA%8C%E9%A1%B9%E6%96%B9%E7%A8%8B-the-binomial-equation&quot;&gt;二项方程 The Binomial Equation&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;#%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95-analytic-geometry&quot;&gt;解析几何 Analytic Geometry&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;#%E7%90%83%E9%9D%A2%E8%A1%A8%E7%A4%BA-the-spherical-representation&quot;&gt;球面表示 The Spherical Representation&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;#todo&quot;&gt;TODO&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;前言&quot;&gt;&lt;a href=&quot;#前言&quot; class=&quot;headerlink&quot; title=&quot;前言&quot;&gt;&lt;/a&gt;前言&lt;/h2&gt;&lt;p&gt;本书假定读者具备大学二年级的数学基础，可作为高等院校高年级本科生以及研究生的教材和参考书&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;术语尽可能与自然科学名词审定委员会 1933年公布的《数学名词》中保持一致&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;单复变量的标准基础教材&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;作者仍然坚信几何方法的基础作用，&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="复分析" scheme="https://yexiaorain.github.io/Math/categories/%E5%A4%8D%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="复分析" scheme="https://yexiaorain.github.io/Math/tags/%E5%A4%8D%E5%88%86%E6%9E%90/"/>
-    
-    <category term="复数" scheme="https://yexiaorain.github.io/Math/tags/%E5%A4%8D%E6%95%B0/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Walter Rudin 数学分析原理 11 Lebesgue理论</title>
-    <link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_11/"/>
-    <id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_11/</id>
-    <published>2025-03-30T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.619Z</updated>
-    
-    
-    <summary type="html">&lt;h2 id=&quot;Lebesgue理论-the-lebesgue-theory&quot;&gt;&lt;a href=&quot;#Lebesgue理论-the-lebesgue-theory&quot; class=&quot;headerlink&quot; title=&quot;Lebesgue理论 the lebesgue theory&quot;&gt;&lt;/a&gt;Lebesgue理论 the lebesgue theory&lt;/h2&gt;&lt;p&gt;在相当广泛的条件下证明某些关键定理，只有若干主干清醒做了简略的证明&lt;/p&gt;
-&lt;h3 id=&quot;集函数-set-functions&quot;&gt;&lt;a href=&quot;#集函数-set-functions&quot; class=&quot;headerlink&quot; title=&quot;集函数 set functions&quot;&gt;&lt;/a&gt;集函数 set functions&lt;/h3&gt;&lt;p&gt;如果A与B是任意两个集，我们把满足$x\in A,x\not \in B$的一切$x$的集合记作$A-B$, 这并不意味$B\subset A$, 用0表示空集，如果$A\cap B&amp;#x3D;0$就说A与B不相交交&lt;/p&gt;
-&lt;p&gt;11.1  定义 $\mathscr{R}$是由集构成的一个类，并且由$A\in \mathscr{R}$ 能推出$A\cup B\in \mathscr{R},A-B\in \mathscr{R}$&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;就称 $\mathscr{R}$是环 ring&lt;ul&gt;
-&lt;li&gt;这个性质和 群环域 的 环 不一样！？！？？？&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;由于$A\cap B&amp;#x3D;A-(A-B)$, 所以当$\mathscr{R}$是环时，必然有$A\cap B\in \mathscr{R}$&lt;/li&gt;
-&lt;li&gt;如果一旦$A_n\in \mathscr{R}$&lt;/li&gt;
-&lt;li&gt;就有$\cup_{n&amp;#x3D;1}^{\infty} A_n\in \mathscr{R}$&lt;/li&gt;
-&lt;li&gt;$\mathscr{R}$便叫做$\sigma-$环&lt;ul&gt;
-&lt;li&gt;对可列无穷并封闭&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;由于$\cap_{n&amp;#x3D;1}^{\infty} A_n&amp;#x3D;A_1-\cup_{n&amp;#x3D;1}^{\infty} (A_1-A_n)$, 因而如果$\mathscr{R}$是$\sigma-$环，必然$\cap_{n&amp;#x3D;1}^{\infty} A_n\in \mathscr{R}$&lt;ul&gt;
-&lt;li&gt;则对可列无穷交封闭&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    <category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Walter Rudin 数学分析原理 10 微分形式的积分</title>
-    <link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_10/"/>
-    <id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_10/</id>
-    <published>2025-03-23T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.618Z</updated>
-    
-    
-    <summary type="html">&lt;h2 id=&quot;微分形式的积分-integration-of-differential-forms&quot;&gt;&lt;a href=&quot;#微分形式的积分-integration-of-differential-forms&quot; class=&quot;headerlink&quot; title=&quot;微分形式的积分 integration of differential forms&quot;&gt;&lt;/a&gt;微分形式的积分 integration of differential forms&lt;/h2&gt;&lt;p&gt;本章致力于积分理论中的欧几里得空间 的几何紧密相关的各方面，&lt;/p&gt;
-&lt;h3 id=&quot;积分-integration&quot;&gt;&lt;a href=&quot;#积分-integration&quot; class=&quot;headerlink&quot; title=&quot;积分 integration&quot;&gt;&lt;/a&gt;积分 integration&lt;/h3&gt;&lt;p&gt;10.1 定义设$I^k$是$R^k$中的k-方格, 它由满足 $a_i \le x_i \le b_i$的一切, $x&amp;#x3D;(x_1,\cdots,x_k)$组成&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;$I^j$是$R^j$中的$j-$方格, 前j个不等式确定, $f$是$I^k$上的实连续函数&lt;/li&gt;
-&lt;li&gt;$f&amp;#x3D;f_k$&lt;ul&gt;
-&lt;li&gt;$f_{k-1}(x_1,\cdots,x_{k-1})&amp;#x3D;\int_{a_k}^{b_k} f_k(x_1,\cdots,x_{k-1},x_k)d x_k$,&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;$f_k$在$I^k$上的一致连续性表明$f_{k-1}$在$I^{k-1}$上连续&lt;/li&gt;
-&lt;li&gt;因此重复这样能得到$I^j$上的连续函数&lt;/li&gt;
-&lt;li&gt;$f_{j-1}$是$f_j$关于$x_j$在$[a_j,b_j]上的积分$ 这样$k$步以后, 得到一个数$f_0$, 我们就把这个数叫做$f$在$I^k$上的积分，并写成下面这种形式$\int_{I^k} f(x) dx$或 $\int_{I^k}f$&lt;/li&gt;
-&lt;li&gt;感觉上可能与积分的顺序有关， 用$L(f)$表示一个顺序的积分结果$L’(f)$表示另一个顺序的积分结果&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    <category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Walter Rudin 数学分析原理 9 多元函数</title>
-    <link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_9/"/>
-    <id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_9/</id>
-    <published>2025-03-16T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.620Z</updated>
-    
-    
-    <summary type="html">&lt;h2 id=&quot;多元函数-functions-of-several-variables&quot;&gt;&lt;a href=&quot;#多元函数-functions-of-several-variables&quot; class=&quot;headerlink&quot; title=&quot;多元函数 functions of several variables&quot;&gt;&lt;/a&gt;多元函数 functions of several variables&lt;/h2&gt;&lt;p&gt;主要讨论 euclidean n-space $R^n$ 中&lt;/p&gt;
-&lt;h3 id=&quot;线性变换-linear-transformations&quot;&gt;&lt;a href=&quot;#线性变换-linear-transformations&quot; class=&quot;headerlink&quot; title=&quot;线性变换 linear transformations&quot;&gt;&lt;/a&gt;线性变换 linear transformations&lt;/h3&gt;&lt;p&gt;9.1 &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;向量空间vector space，加法封闭，scalar数乘封闭&lt;/li&gt;
-&lt;li&gt;线性组合linear combination，张成 生成span&lt;ul&gt;
-&lt;li&gt;每一个 生成 是向量空间&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;线性无关independent, $\sum c_{i}x_{i}&amp;#x3D;0$可推出 所有$c_{i}&amp;#x3D;0$ （任一个不能被其它线性表出）&lt;/li&gt;
-&lt;li&gt;空间X 含有由r个向量，组成无关集，不含r+1个向量的无关集，X是r维， dim X &amp;#x3D; r&lt;/li&gt;
-&lt;li&gt;X的一个无关子集 能 span X,那么 这个子集称作一个基&lt;/li&gt;
-&lt;li&gt;{$e_1,\dots,e_{n}$称作$\mathbb{R}^n$的标准基 standard basis&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    <category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Walter Rudin 数学分析原理 8 一些特殊函数</title>
-    <link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_8/"/>
-    <id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_8/</id>
-    <published>2025-03-09T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.620Z</updated>
-    
-    
-    <summary type="html">&lt;h2 id=&quot;一些特殊函数-some-special-functions&quot;&gt;&lt;a href=&quot;#一些特殊函数-some-special-functions&quot; class=&quot;headerlink&quot; title=&quot;一些特殊函数 some special functions&quot;&gt;&lt;/a&gt;一些特殊函数 some special functions&lt;/h2&gt;&lt;h3 id=&quot;幂级数-power-series&quot;&gt;&lt;a href=&quot;#幂级数-power-series&quot; class=&quot;headerlink&quot; title=&quot;幂级数 power series&quot;&gt;&lt;/a&gt;幂级数 power series&lt;/h3&gt;&lt;p&gt;$f(x)&amp;#x3D;\sum_{n&amp;#x3D;0}^{\infty}c_n x^n$， 在0点展开&lt;/p&gt;
-&lt;p&gt;更一般 $f(x)&amp;#x3D;\sum_{n&amp;#x3D;0}^{\infty}c_n (x-a)^n$ 在a点展开&lt;/p&gt;
-&lt;p&gt;这些都称作解析函数 analytic functions&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;限制x实值，（不会遇到 3.39 收敛圆）而是面向收敛区间&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;8.1 假设对于 $|x| &amp;lt; R$级数$\sum_{n&amp;#x3D;0}^{\infty} c_nx^n$收敛&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;令$f(x)&amp;#x3D;\sum_{n&amp;#x3D;0}^{\infty} c_nx^n, |x| &amp;lt; R$&lt;/li&gt;
-&lt;li&gt;那么 任意$\epsilon &amp;gt; 0$, $f(x)$在$[-R+\epsilon,R+\epsilon]$上一致收敛，在(-R,R)连续，可微，且&lt;/li&gt;
-&lt;li&gt;$f’(x)&amp;#x3D;\sum_{n&amp;#x3D;1}^{\infty} nc_nx^{n-1}, |x|&amp;lt; R$&lt;/li&gt;
-&lt;li&gt;证明&lt;ul&gt;
-&lt;li&gt;$|c_nx^n|\le |c_n(R-\epsilon)^n|$&lt;ul&gt;
-&lt;li&gt;$\sum c_n(R-\epsilon)^n$ 绝对收l敛(3.39 收敛半径内绝对收敛)，由7.10（被值控制，值收敛，则一致收敛） $f_n$ 一致收敛&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;根据收敛半径 $R$ 的定义，而导函数中$R&amp;#x3D;\sup \lim_{n\to\infty} \sqrt[n]{nc_n} &amp;#x3D;\sup \lim_{n\to\infty} \sqrt[n]{c_n}$ ，所以 幂级数 和 幂级数导数 的定义域相同&lt;/li&gt;
-&lt;li&gt;幂级数导数在$[-R-\epsilon,R+\epsilon]$一致收敛，7.17(一致收敛与微分保持)，可证明 收敛到导数&lt;/li&gt;
-&lt;li&gt;对于任意 $x&amp;lt;R$ 能找到$\epsilon$&lt;/li&gt;
-&lt;li&gt;连续性 5.2 可微则连续&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;推论&lt;ul&gt;
-&lt;li&gt;$(-R,R)$内有任意阶的导数&lt;/li&gt;
-&lt;li&gt;特别的$f^{(k)}(0)&amp;#x3D;k!c_k$&lt;/li&gt;
-&lt;li&gt;注意的是 这里看上去 f 与 ($c_k$列) 构成一一对应关系，但这里有前提是0的邻域收敛，如果一个在邻域收敛但是任然任意阶可导的函数的反向是不能得到原函数的 &lt;ul&gt;
-&lt;li&gt;$f(x)&amp;#x3D;e^{-\frac{1}{x^2}}, f(x)&amp;#x3D;0(当x&amp;#x3D;0)$ 它任意阶导系数为0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;补充 在一个端点 例如x&amp;#x3D;R 如果也收敛，那么也连续&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;这类的东西好想画2x2的方格，每次都是“冂”形状的证明路径&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    <category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Walter Rudin 数学分析原理 7 函数序列与函数项极限</title>
-    <link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_7/"/>
-    <id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_7/</id>
-    <published>2025-03-02T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.620Z</updated>
-    
-    
-    <summary type="html">&lt;h2 id=&quot;函数序列与函数项级数-sequences-and-series-of-functions&quot;&gt;&lt;a href=&quot;#函数序列与函数项级数-sequences-and-series-of-functions&quot; class=&quot;headerlink&quot; title=&quot;函数序列与函数项级数 sequences and series of functions&quot;&gt;&lt;/a&gt;函数序列与函数项级数 sequences and series of functions&lt;/h2&gt;&lt;p&gt;这一章里 只限于讨论复值函数。&lt;/p&gt;
-&lt;p&gt;注意力：调换两个极限过程时出现的若干问题（when limit processes are interchanged）&lt;/p&gt;
-&lt;h3 id=&quot;主要问题的讨论-discussion-of-main-problem&quot;&gt;&lt;a href=&quot;#主要问题的讨论-discussion-of-main-problem&quot; class=&quot;headerlink&quot; title=&quot;主要问题的讨论 discussion of main problem&quot;&gt;&lt;/a&gt;主要问题的讨论 discussion of main problem&lt;/h3&gt;&lt;p&gt;7.1, n&amp;#x3D;1,2, {$f_n$}是一个定义在集E上的函数序列，再假设${f_n(x)}$对于每个$x\in E$收敛，可由&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;$f(x)&amp;#x3D;\lim_{n\to\infty} f_n(x)$确定一个函数f&lt;/li&gt;
-&lt;li&gt;称$f_n$在$E$上收敛,f是{$f_n$}的极限limit 或 极限函数limit function&lt;/li&gt;
-&lt;li&gt;{$f_n$} converges to f pointwise on E, 在E上逐点收敛到f&lt;/li&gt;
-&lt;li&gt;类似的 $f(x)&amp;#x3D;\sum_{n&amp;#x3D;1}^{\infty} f_n(x), x\in E$, 说f是 级数$\sum f_n$的和. f is called the sum of the series $\sum f_n$&lt;/li&gt;
-&lt;li&gt;那么研究什么呢，例如 连续性，可微性，可积 这些性质能否保持，导数的关系&lt;ul&gt;
-&lt;li&gt;例如连续性: &lt;ul&gt;
-&lt;li&gt;点连续 $\lim_{t\to x}f(t)&amp;#x3D;f(x)$&lt;/li&gt;
-&lt;li&gt;是否保持连续性 $\lim_{t\to x}\lim_{n\to \infty}f_n(t)&amp;#x3D;?&amp;#x3D;\lim_{n\to\infty} \lim_{t \to x}f_n(t)$  或者说这个次序是否影响结果&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    <category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>韦达跳跃Vieta jumping</title>
-    <link href="https://yexiaorain.github.io/Math/2025-03-01-Vieta_jumping/"/>
-    <id>https://yexiaorain.github.io/Math/2025-03-01-Vieta_jumping/</id>
-    <published>2025-02-28T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.613Z</updated>
-    
-    
-    <summary type="html">1988imop6</summary>
-    
-    
-    
-    <category term="数论" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E8%AE%BA/"/>
-    
-    
-    <category term="数论" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E8%AE%BA/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Walter Rudin 数学分析原理 6 Riemann-Stieltjes积分</title>
-    <link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_6/"/>
-    <id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_6/</id>
-    <published>2025-02-23T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.619Z</updated>
-    
-    
-    <summary type="html">&lt;h2 id=&quot;Riemann-Stieltjes-积分integral&quot;&gt;&lt;a href=&quot;#Riemann-Stieltjes-积分integral&quot; class=&quot;headerlink&quot; title=&quot;Riemann-Stieltjes 积分integral&quot;&gt;&lt;/a&gt;Riemann-Stieltjes 积分integral&lt;/h2&gt;&lt;p&gt;先讨论区间上实值函数的积分，&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;后面推广到区间上的复值和向量值函数的积分&lt;/li&gt;
-&lt;li&gt;10～11章 再讨论在不是区间上的积分&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id=&quot;积分的定义和存在性-definition-and-existence-of-the-integral&quot;&gt;&lt;a href=&quot;#积分的定义和存在性-definition-and-existence-of-the-integral&quot; class=&quot;headerlink&quot; title=&quot;积分的定义和存在性 definition and existence of the integral&quot;&gt;&lt;/a&gt;积分的定义和存在性 definition and existence of the integral&lt;/h3&gt;&lt;p&gt;6.1 let &lt;code&gt;[a,b]&lt;/code&gt; be a given interval. by a partition P of [a,b] we mean a finite set of points $x_0,\cdots,x_n$ where&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;$a &amp;#x3D; x_0 \le x_1 \le \cdots \le x_{n-1} \le x_n&amp;#x3D;b$&lt;/li&gt;
-&lt;li&gt;令 $\Delta x_i&amp;#x3D;x_i-x_{i-1}$&lt;/li&gt;
-&lt;li&gt;假设f is a bounded real function defined on [a,b]. Corresponding to each partition P of [a,b] we put&lt;/li&gt;
-&lt;li&gt;$M_i&amp;#x3D;\sup f(x)$ $x_{i-1}\le x \le x_i$ 每个区间上确界&lt;/li&gt;
-&lt;li&gt;$m_i&amp;#x3D;\inf f(x)$ $x_{i-1}\le x \le x_i$ 每个区间下确界&lt;ul&gt;
-&lt;li&gt;$U(P,f)&amp;#x3D;\sum_{i&amp;#x3D;1}^n M_i\Delta x_i$  这个和不小于原来的 面积, 上和 上积分&lt;/li&gt;
-&lt;li&gt;$L(P,f)&amp;#x3D;\sum_{i&amp;#x3D;1}^n m_i\Delta x_i$ 这个和不大于原来的 面积，下和 下积分&lt;/li&gt;
-&lt;li&gt;$\bar{\int_a^b} f dx &amp;#x3D; \inf U(P,f)$ 上和的下确界, 称作 upper Riemann integrals of f&lt;/li&gt;
-&lt;li&gt;$\underline{\int}_a^b f dx &amp;#x3D; \sup L(P,f)$ 下和的上确界 ,称作 lower Riemann integrals of f (这个tex怎么打啊??&lt;/li&gt;
-&lt;li&gt;over &lt;code&gt;[a,b]&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;如果 upper &amp;#x3D; lower ,那么 称f is Riemann-integrable on [a,b] ,  $f\in \mathscr{R}$ ,, (mathscr)&lt;ul&gt;
-&lt;li&gt;记作$\int_a^b f(x) dx$&lt;/li&gt;
-&lt;li&gt;因为假设 $f$ is a bounded real function, 所以存在$m,M$, 使得$m \le f([a,b])\le M$&lt;/li&gt;
-&lt;li&gt;$m(b-a)\le L(P,f)\le U(P,f) \le M(b-a)$ 注意的是，这个条件 并不要求 黎曼积分存在，这是描述f上下界与 下和 上和 的大小关系&lt;ul&gt;
-&lt;li&gt;也就是有界函数f,上积分和下积分都有定义&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    <category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Walter Rudin 数学分析原理 5 微分法</title>
-    <link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_5/"/>
-    <id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_5/</id>
-    <published>2025-02-16T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.619Z</updated>
-    
-    
-    <summary type="html">&lt;h2 id=&quot;微分法-differentiation&quot;&gt;&lt;a href=&quot;#微分法-differentiation&quot; class=&quot;headerlink&quot; title=&quot;微分法 differentiation&quot;&gt;&lt;/a&gt;微分法 differentiation&lt;/h2&gt;&lt;h3 id=&quot;实函数中的导数-the-derivative-of-a-real-function&quot;&gt;&lt;a href=&quot;#实函数中的导数-the-derivative-of-a-real-function&quot; class=&quot;headerlink&quot; title=&quot;实函数中的导数 the derivative of a real function&quot;&gt;&lt;/a&gt;实函数中的导数 the derivative of a real function&lt;/h3&gt;&lt;p&gt;5.1 Let f be defined (and real-valued) on &lt;code&gt;[a,b]&lt;/code&gt;, For any x in &lt;code&gt;[a,b]&lt;/code&gt; form the quotient&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;$\phi(t)&amp;#x3D;\frac{f(t)-f(x)}{t-x}, a &amp;lt; t &amp;lt; b,t\neq x$&lt;/li&gt;
-&lt;li&gt;define: $f’(x)&amp;#x3D;\lim_{t\to x} \phi(t)$ 需要右侧存在， called the derivative导函数 of f &lt;/li&gt;
-&lt;li&gt;如果 $f’(x)$ 在点x定义, 称f is differentiable at x, 如果 逐点 differentiable, 则称E上 differentiable&lt;/li&gt;
-&lt;li&gt;类似的，可以在点讨论 导函数左右极限，可以引出左导数右导数&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    <category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Walter Rudin 数学分析原理 4 连续性</title>
-    <link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_4/"/>
-    <id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_4/</id>
-    <published>2025-02-09T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.619Z</updated>
-    
-    
-    <summary type="html">&lt;h2 id=&quot;连续性-continuity&quot;&gt;&lt;a href=&quot;#连续性-continuity&quot; class=&quot;headerlink&quot; title=&quot;连续性 continuity&quot;&gt;&lt;/a&gt;连续性 continuity&lt;/h2&gt;&lt;h3 id=&quot;函数的极限-limit-of-functions&quot;&gt;&lt;a href=&quot;#函数的极限-limit-of-functions&quot; class=&quot;headerlink&quot; title=&quot;函数的极限 limit of functions&quot;&gt;&lt;/a&gt;函数的极限 limit of functions&lt;/h3&gt;&lt;p&gt;4.1 X,Y是度量空间, $E\subset X$,f maps E into Y，p是E的极限点. We write $f(x) \to q$ as $x \to p$, or &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;$\lim_{x\to p} f(x)&amp;#x3D;q$&lt;/li&gt;
-&lt;li&gt;这里是 可以在度量空间X通过控制p的距离（邻域）$0&amp;lt;d_X(x,p) &amp;lt; \delta$，来控制在度量空间Y中$d_Y(f(x),q) &amp;lt; \epsilon$的距离&lt;/li&gt;
-&lt;li&gt;注意1: $p\in X$ 不一定$p\in E$, &lt;/li&gt;
-&lt;li&gt;注意2: 关注的是邻域 不含中心点的 $0 &amp;lt; d_X(x,p)$, 所以 $f(p)\neq \lim_{x\to p}f(x)$ 也是可能的&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    <category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Walter Rudin 数学分析原理 3 数列与级数</title>
-    <link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_3/"/>
-    <id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_3/</id>
-    <published>2025-02-02T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.619Z</updated>
-    
-    
-    <summary type="html">&lt;h2 id=&quot;数列与级数-numerical-sequences-and-series&quot;&gt;&lt;a href=&quot;#数列与级数-numerical-sequences-and-series&quot; class=&quot;headerlink&quot; title=&quot;数列与级数 numerical sequences and series&quot;&gt;&lt;/a&gt;数列与级数 numerical sequences and series&lt;/h2&gt;&lt;h3 id=&quot;收敛序列-convergent-sequences&quot;&gt;&lt;a href=&quot;#收敛序列-convergent-sequences&quot; class=&quot;headerlink&quot; title=&quot;收敛序列 convergent sequences&quot;&gt;&lt;/a&gt;收敛序列 convergent sequences&lt;/h3&gt;&lt;p&gt;3.1 数列收敛converge，能找到p，对于任意给定距离需求，可以通过N来控制 $|a_{n&amp;gt;N}-p|&amp;lt;$距离需求&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;否则  diverge&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    <category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Walter Rudin 数学分析原理 2 基础拓扑</title>
-    <link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_2/"/>
-    <id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_2/</id>
-    <published>2025-01-26T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.619Z</updated>
-    
-    
-    <summary type="html">&lt;h2 id=&quot;基础拓扑-Basic-topology&quot;&gt;&lt;a href=&quot;#基础拓扑-Basic-topology&quot; class=&quot;headerlink&quot; title=&quot;基础拓扑 Basic topology&quot;&gt;&lt;/a&gt;基础拓扑 Basic topology&lt;/h2&gt;&lt;h3 id=&quot;有限集、可数集和不可数集&quot;&gt;&lt;a href=&quot;#有限集、可数集和不可数集&quot; class=&quot;headerlink&quot; title=&quot;有限集、可数集和不可数集&quot;&gt;&lt;/a&gt;有限集、可数集和不可数集&lt;/h3&gt;&lt;p&gt;2.1 A,B 都是 sets, A中x和B中一个元素关联associated, f(x)表示，f is said to be a function from A to B(or mapping of A into B).&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;the set A is called the &lt;code&gt;domain&lt;/code&gt; of f(we also say f is defined on A)&lt;/li&gt;
-&lt;li&gt;and the elements f(x) are called the values of f. the set of all values of f is called the &lt;code&gt;range&lt;/code&gt; of f&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    <category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Walter Rudin 数学分析原理 1 实数系与复数系</title>
-    <link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_1/"/>
-    <id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_1/</id>
-    <published>2025-01-19T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.618Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;isbn&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;中文 9787111134176&lt;/li&gt;
-&lt;li&gt;英文 9787111619543&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;前言&quot;&gt;&lt;a href=&quot;#前言&quot; class=&quot;headerlink&quot; title=&quot;前言&quot;&gt;&lt;/a&gt;前言&lt;/h2&gt;&lt;p&gt;受众：数学专业高年级，或一年级研究生&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    <category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>概率论基础教程</title>
-    <link href="https://yexiaorain.github.io/Math/A_First_Course_in_Probability/"/>
-    <id>https://yexiaorain.github.io/Math/A_First_Course_in_Probability/</id>
-    <published>2025-01-06T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.613Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;前置知识：微积分&lt;/p&gt;
-&lt;p&gt;9版&lt;/p&gt;
-&lt;p&gt;isbn 9787111447894&lt;/p&gt;
-&lt;p&gt;推荐：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;专业名词出现时有对应英文&lt;/li&gt;
-&lt;li&gt;有小结&lt;/li&gt;
-&lt;li&gt;例题, 感觉选得也挺好的&lt;/li&gt;
-&lt;li&gt;习题 （部分有答案，感觉选题不算紧凑偏题海）&lt;/li&gt;
-&lt;li&gt;理论习题 (有提示)&lt;/li&gt;
-&lt;li&gt;自检习题 （部分有答案，感觉选题不算紧凑偏题海）&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="概率论" scheme="https://yexiaorain.github.io/Math/categories/%E6%A6%82%E7%8E%87%E8%AE%BA/"/>
-    
-    
-    <category term="概率论" scheme="https://yexiaorain.github.io/Math/tags/%E6%A6%82%E7%8E%87%E8%AE%BA/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>普林斯顿 概率论读本</title>
-    <link href="https://yexiaorain.github.io/Math/the_probability_lifesaver/"/>
-    <id>https://yexiaorain.github.io/Math/the_probability_lifesaver/</id>
-    <published>2024-12-31T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.622Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;前置知识：微积分， 看了下有些结论需要依赖复分析的结果&lt;/p&gt;
-&lt;p&gt;isbn 9787115543776&lt;/p&gt;
-&lt;p&gt;优点：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;脉络很好，非常喜欢整体性，&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;缺点：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;有习题 无直接的答案，好像也没有答案书&lt;/li&gt;
-&lt;li&gt;很多专业名词出现时没有对应英文&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="概率论" scheme="https://yexiaorain.github.io/Math/categories/%E6%A6%82%E7%8E%87%E8%AE%BA/"/>
-    
-    
-    <category term="概率论" scheme="https://yexiaorain.github.io/Math/tags/%E6%A6%82%E7%8E%87%E8%AE%BA/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>普林斯顿 微积分读本</title>
-    <link href="https://yexiaorain.github.io/Math/the_calculus_lifesaver/"/>
-    <id>https://yexiaorain.github.io/Math/the_calculus_lifesaver/</id>
-    <published>2024-12-19T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.621Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;isbn 978711543559&lt;/p&gt;
-&lt;p&gt;据说有视频课 calclifesaver.com&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>普林斯顿 数学分析读本</title>
-    <link href="https://yexiaorain.github.io/Math/the_real_analysis_lifesaver/"/>
-    <id>https://yexiaorain.github.io/Math/the_real_analysis_lifesaver/</id>
-    <published>2024-12-19T16:00:00.000Z</published>
-    <updated>2025-12-30T16:35:40.622Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;isbn 9787115543844&lt;/p&gt;
-&lt;p&gt;这英文是 real analysis, 后缀是 all the tools you need to understand proofs&lt;/p&gt;
-&lt;p&gt;据说有视频课 calclifesaver.com&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    
-    <category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/>
-    
-    <category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
-    
-  </entry>
-  
-</feed>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><feed xmlns="http://www.w3.org/2005/Atom"><title>YeXiaoRain's Math</title><link href="https://yexiaorain.github.io/Math/atom.xml" rel="self"/><link href="https://yexiaorain.github.io/Math/"/><updated>2026-01-29T00:00:00Z</updated><id>https://yexiaorain.github.io/Math/</id><author><name>YeXiaoRain</name></author><generator uri="https://gohugo.io/">Hugo</generator><entry><title>股票</title><link href="https://yexiaorain.github.io/Math/2026-01-29-gupiao/"/><id>https://yexiaorain.github.io/Math/2026-01-29-gupiao/</id><published>2026-01-29T00:00:00Z</published><updated>2026-01-29T00:00:00Z</updated><summary type="html">个人的胡思乱想整理</summary><category term="股票" scheme="https://yexiaorain.github.io/Math/categories/%E8%82%A1%E7%A5%A8/"/><category term="股票" scheme="https://yexiaorain.github.io/Math/tags/%E8%82%A1%E7%A5%A8/"/></entry><entry><title>LarsVAhlfors 复分析 4 复积分</title><link href="https://yexiaorain.github.io/Math/Complex_Analysis_4/"/><id>https://yexiaorain.github.io/Math/Complex_Analysis_4/</id><published>2025-04-22T00:00:00Z</published><updated>2025-04-22T00:00:00Z</updated><summary type="html">4 复积分 Complex Integration 4.1 基本定理 Fundamental Theorems 解析函数的许多重要性质不用复积分是很难证明的。举例来说，不借助复积分或等价工具，要证明一个解析函数的导数是连续的，或证明高阶导数存在，仅在最近才成为可能。当前，至少可以说，不用积分的证明比经典证明要困难得多
+R. L. Plunkett 不用积分证明了导数的连续性（Bull. Am. Math. Soc. 65, 1959）。E. H. Connell 和 P. Porcelli 证明了所有导数的存在（Bull. Am. Math. Soc. 67, 1961）。这两个证明都依赖 G. T. Whyburn 的一个拓扑定理。 正像在实变量的情形中一样，我们仍区分开定积分和不定积分。不定积分是一个函数，它的导数等于一个域内的已知解析函数。在许多初等情形中，不定积分可以从已知求导公式的反演求得。定积分是在可微弧或分段可微弧上进行的，并不限于解析函数。它们可以用实积分定义中类似的极限法来定义。实际上，我们将应用实积分来定义复定积分。这就使我们可以不必重复作存在性的证明，因为它基本上和实变量的情形相同。读者应对实连续函数的定积分理论十分熟悉。</summary><category term="复分析" scheme="https://yexiaorain.github.io/Math/categories/%E5%A4%8D%E5%88%86%E6%9E%90/"/><category term="复分析" scheme="https://yexiaorain.github.io/Math/tags/%E5%A4%8D%E5%88%86%E6%9E%90/"/><category term="复积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%A4%8D%E7%A7%AF%E5%88%86/"/></entry><entry><title>LarsVAhlfors 复分析 3 作为映射的解析函数</title><link href="https://yexiaorain.github.io/Math/Complex_Analysis_3/"/><id>https://yexiaorain.github.io/Math/Complex_Analysis_3/</id><published>2025-04-15T00:00:00Z</published><updated>2025-04-15T00:00:00Z</updated><summary type="html">第3章 作为映射的解析函数 Analytic functions as mappings 函数 $w=f(z)$ 可以看成是一个映射，它把点 $z$ 用它的象 $w$ 表示。本章的目的是以初等方式研究解析函数所规定的映射的一些特殊性质。
+为了实现这一计划，需要推导出一些具有普遍性的基础概念，否则势必被迫引入许多特定的定义，而它们之间的相互关系却是不易辨清的。由于现在的学生在早期阶段就接受抽象和普遍性的教育，所以无须多说。但是，提出这样的警告可能较为恰当，即最大程度的普遍性不应当成为目的
+在3.1节，我们将介绍点集拓扑和度量空间的一些基础知识。由于我们只涉及研究解析函数所必需的一些基本性质，所以不需作更深入的讨论。如果读者认为自己已经完全熟悉了这部分内容，那就只需读一下专门术语就可以了。
+作者认为：要熟练地研究解析函数，既需要几何直觉，又需要计算技巧。为此，在与3.1节仅有较少联系的3.2、3.3节中，特意通过详细研究一些初等映射来讨论几何直觉。同时我们将几何图像作为推理的指南而不是推理的基础，由此尝试培养严密的几何思维。</summary><category term="复分析" scheme="https://yexiaorain.github.io/Math/categories/%E5%A4%8D%E5%88%86%E6%9E%90/"/><category term="复分析" scheme="https://yexiaorain.github.io/Math/tags/%E5%A4%8D%E5%88%86%E6%9E%90/"/><category term="作为映射的解析函数" scheme="https://yexiaorain.github.io/Math/tags/%E4%BD%9C%E4%B8%BA%E6%98%A0%E5%B0%84%E7%9A%84%E8%A7%A3%E6%9E%90%E5%87%BD%E6%95%B0/"/></entry><entry><title>LarsVAhlfors 复分析 2 复函数</title><link href="https://yexiaorain.github.io/Math/Complex_Analysis_2/"/><id>https://yexiaorain.github.io/Math/Complex_Analysis_2/</id><published>2025-04-08T00:00:00Z</published><updated>2025-04-08T00:00:00Z</updated><summary type="html">2. 复函数 complex functions 2.1 解析函数的概念 introduction to the concept of analytic function 只有解析analytic函数 或 全纯holomorphic函数可以自由的进行微分和积分
+考虑
+实变量 实函数 复变量 实函数 复变量 复函数 实变量 复函数 每个函数都定义在一个开集上</summary><category term="复分析" scheme="https://yexiaorain.github.io/Math/categories/%E5%A4%8D%E5%88%86%E6%9E%90/"/><category term="复分析" scheme="https://yexiaorain.github.io/Math/tags/%E5%A4%8D%E5%88%86%E6%9E%90/"/><category term="复函数" scheme="https://yexiaorain.github.io/Math/tags/%E5%A4%8D%E5%87%BD%E6%95%B0/"/></entry><entry><title>LarsVAhlfors 复分析 1 复数</title><link href="https://yexiaorain.github.io/Math/Complex_Analysis_1/"/><id>https://yexiaorain.github.io/Math/Complex_Analysis_1/</id><published>2025-04-01T00:00:00Z</published><updated>2025-04-01T00:00:00Z</updated><summary type="html">isbn
+中文 9787111703365
+英文 9787111701026
+复数 complex numbers
+复数代数 the algebra of complex numbers 算术运算 Arithmetric Operations 平方根 Square Roots 合理性 Justification 共轭和绝对值 Conjugation, Absolute Value 不等式 Inequalities 复数的几何表示 the geometric representation of Complex Numbers 几何加法和几何乘法 Geometric Addition and Multiplication 二项方程 The Binomial Equation 解析几何 Analytic Geometry 球面表示 The Spherical Representation TODO 前言 本书假定读者具备大学二年级的数学基础，可作为高等院校高年级本科生以及研究生的教材和参考书
+术语尽可能与自然科学名词审定委员会 1933年公布的《数学名词》中保持一致 单复变量的标准基础教材
+作者仍然坚信几何方法的基础作用，</summary><category term="复分析" scheme="https://yexiaorain.github.io/Math/categories/%E5%A4%8D%E5%88%86%E6%9E%90/"/><category term="复分析" scheme="https://yexiaorain.github.io/Math/tags/%E5%A4%8D%E5%88%86%E6%9E%90/"/><category term="复数" scheme="https://yexiaorain.github.io/Math/tags/%E5%A4%8D%E6%95%B0/"/></entry><entry><title>Walter Rudin 数学分析原理 11 Lebesgue理论</title><link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_11/"/><id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_11/</id><published>2025-03-31T00:00:00Z</published><updated>2025-03-31T00:00:00Z</updated><summary type="html">Lebesgue理论 the lebesgue theory 在相当广泛的条件下证明某些关键定理，只有若干主干清醒做了简略的证明
+集函数 set functions 如果A与B是任意两个集，我们把满足$x\in A,x\not \in B$的一切$x$的集合记作$A-B$, 这并不意味$B\subset A$, 用0表示空集，如果$A\cap B=0$就说A与B不相交交
+11.1 定义 $\mathscr{R}$是由集构成的一个类，并且由$A\in \mathscr{R}$ 能推出$A\cup B\in \mathscr{R},A-B\in \mathscr{R}$
+就称 $\mathscr{R}$是环 ring 这个性质和 群环域 的 环 不一样！？！？？？ 由于$A\cap B=A-(A-B)$, 所以当$\mathscr{R}$是环时，必然有$A\cap B\in \mathscr{R}$ 如果一旦$A_n\in \mathscr{R}$ 就有$\cup_{n=1}^{\infty} A_n\in \mathscr{R}$ $\mathscr{R}$便叫做$\sigma-$环 对可列无穷并封闭 由于$\cap_{n=1}^{\infty} A_n=A_1-\cup_{n=1}^{\infty} (A_1-A_n)$, 因而如果$\mathscr{R}$是$\sigma-$环，必然$\cap_{n=1}^{\infty} A_n\in \mathscr{R}$ 则对可列无穷交封闭</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>Walter Rudin 数学分析原理 10 微分形式的积分</title><link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_10/"/><id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_10/</id><published>2025-03-24T00:00:00Z</published><updated>2025-03-24T00:00:00Z</updated><summary type="html">微分形式的积分 integration of differential forms 本章致力于积分理论中的欧几里得空间 的几何紧密相关的各方面，
+积分 integration 10.1 定义设$I^k$是$R^k$中的k-方格, 它由满足 $a_i \le x_i \le b_i$的一切, $x=(x_1,\cdots,x_k)$组成
+$I^j$是$R^j$中的$j-$方格, 前j个不等式确定, $f$是$I^k$上的实连续函数 $f=f_k$ $f_{k-1}(x_1,\cdots,x_{k-1})=\int_{a_k}^{b_k} f_k(x_1,\cdots,x_{k-1},x_k)d x_k$, $f_k$在$I^k$上的一致连续性表明$f_{k-1}$在$I^{k-1}$上连续 因此重复这样能得到$I^j$上的连续函数 $f_{j-1}$是$f_j$关于$x_j$在$[a_j,b_j]上的积分$ 这样$k$步以后, 得到一个数$f_0$, 我们就把这个数叫做$f$在$I^k$上的积分，并写成下面这种形式$\int_{I^k} f(x) dx$或 $\int_{I^k}f$ 感觉上可能与积分的顺序有关， 用$L(f)$表示一个顺序的积分结果$L'(f)$表示另一个顺序的积分结果</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>Walter Rudin 数学分析原理 9 多元函数</title><link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_9/"/><id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_9/</id><published>2025-03-17T00:00:00Z</published><updated>2025-03-17T00:00:00Z</updated><summary type="html">多元函数 functions of several variables 主要讨论 euclidean n-space $R^n$ 中
+线性变换 linear transformations 9.1
+向量空间vector space，加法封闭，scalar数乘封闭 线性组合linear combination，张成 生成span 每一个 生成 是向量空间 线性无关independent, $\sum c_{i}x_{i}=0$可推出 所有$c_{i}=0$ （任一个不能被其它线性表出） 空间X 含有由r个向量，组成无关集，不含r+1个向量的无关集，X是r维， dim X = r X的一个无关子集 能 span X,那么 这个子集称作一个基 {$e_1,\dots,e_{n}$称作$\mathbb{R}^n$的标准基 standard basis</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>Walter Rudin 数学分析原理 8 一些特殊函数</title><link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_8/"/><id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_8/</id><published>2025-03-10T00:00:00Z</published><updated>2025-03-10T00:00:00Z</updated><summary type="html">一些特殊函数 some special functions 幂级数 power series $f(x)=\sum_{n=0}^{\infty}c_n x^n$， 在0点展开
+更一般 $f(x)=\sum_{n=0}^{\infty}c_n (x-a)^n$ 在a点展开
+这些都称作解析函数 analytic functions
+限制x实值，（不会遇到 3.39 收敛圆）而是面向收敛区间 8.1 假设对于 $|x| &lt; R$级数$\sum_{n=0}^{\infty} c_nx^n$收敛
+令$f(x)=\sum_{n=0}^{\infty} c_nx^n, |x| &lt; R$ 那么 任意$\epsilon &gt; 0$, $f(x)$在$[-R+\epsilon,R+\epsilon]$上一致收敛，在(-R,R)连续，可微，且 $f'(x)=\sum_{n=1}^{\infty} nc_nx^{n-1}, |x|&lt; R$ 证明 $|c_nx^n|\le |c_n(R-\epsilon)^n|$ $\sum c_n(R-\epsilon)^n$ 绝对收l敛(3.39 收敛半径内绝对收敛)，由7.10（被值控制，值收敛，则一致收敛） $f_n$ 一致收敛 根据收敛半径 $R$ 的定义，而导函数中$R=\sup \lim_{n\to\infty} \sqrt[n]{nc_n} =\sup \lim_{n\to\infty} \sqrt[n]{c_n}$ ，所以 幂级数 和 幂级数导数 的定义域相同 幂级数导数在$[-R-\epsilon,R+\epsilon]$一致收敛，7.17(一致收敛与微分保持)，可证明 收敛到导数 对于任意 $x 连续性 5.2 可微则连续 推论 $(-R,R)$内有任意阶的导数 特别的$f^{(k)}(0)=k!c_k$ 注意的是 这里看上去 f 与 ($c_k$列) 构成一一对应关系，但这里有前提是0的邻域收敛，如果一个在邻域收敛但是任然任意阶可导的函数的反向是不能得到原函数的 $f(x)=e^{-\frac{1}{x^2}}, f(x)=0(当x=0)$ 它任意阶导系数为0 补充 在一个端点 例如x=R 如果也收敛，那么也连续 这类的东西好想画2x2的方格，每次都是“冂”形状的证明路径</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>Walter Rudin 数学分析原理 7 函数序列与函数项极限</title><link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_7/"/><id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_7/</id><published>2025-03-03T00:00:00Z</published><updated>2025-03-03T00:00:00Z</updated><summary type="html">函数序列与函数项级数 sequences and series of functions 这一章里 只限于讨论复值函数。
+注意力：调换两个极限过程时出现的若干问题（when limit processes are interchanged）
+主要问题的讨论 discussion of main problem 7.1, n=1,2, {$f_n$}是一个定义在集E上的函数序列，再假设${f_n(x)}$对于每个$x\in E$收敛，可由
+$f(x)=\lim_{n\to\infty} f_n(x)$确定一个函数f 称$f_n$在$E$上收敛,f是{$f_n$}的极限limit 或 极限函数limit function {$f_n$} converges to f pointwise on E, 在E上逐点收敛到f 类似的 $f(x)=\sum_{n=1}^{\infty} f_n(x), x\in E$, 说f是 级数$\sum f_n$的和. f is called the sum of the series $\sum f_n$ 那么研究什么呢，例如 连续性，可微性，可积 这些性质能否保持，导数的关系 例如连续性: 点连续 $\lim_{t\to x}f(t)=f(x)$ 是否保持连续性 $\lim_{t\to x}\lim_{n\to \infty}f_n(t)=?=\lim_{n\to\infty} \lim_{t \to x}f_n(t)$ 或者说这个次序是否影响结果</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>韦达跳跃Vieta jumping</title><link href="https://yexiaorain.github.io/Math/2025-03-01-Vieta_jumping/"/><id>https://yexiaorain.github.io/Math/2025-03-01-Vieta_jumping/</id><published>2025-03-01T00:00:00Z</published><updated>2025-03-01T00:00:00Z</updated><summary type="html">1988imop6</summary><category term="数论" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E8%AE%BA/"/><category term="数论" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E8%AE%BA/"/></entry><entry><title>Walter Rudin 数学分析原理 6 Riemann-Stieltjes积分</title><link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_6/"/><id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_6/</id><published>2025-02-24T00:00:00Z</published><updated>2025-02-24T00:00:00Z</updated><summary type="html">Riemann-Stieltjes 积分integral 先讨论区间上实值函数的积分，
+后面推广到区间上的复值和向量值函数的积分 10～11章 再讨论在不是区间上的积分 积分的定义和存在性 definition and existence of the integral 6.1 let [a,b] be a given interval. by a partition P of [a,b] we mean a finite set of points $x_0,\cdots,x_n$ where
+$a = x_0 \le x_1 \le \cdots \le x_{n-1} \le x_n=b$ 令 $\Delta x_i=x_i-x_{i-1}$ 假设f is a bounded real function defined on [a,b]. Corresponding to each partition P of [a,b] we put $M_i=\sup f(x)$ $x_{i-1}\le x \le x_i$ 每个区间上确界 $m_i=\inf f(x)$ $x_{i-1}\le x \le x_i$ 每个区间下确界 $U(P,f)=\sum_{i=1}^n M_i\Delta x_i$ 这个和不小于原来的 面积, 上和 上积分 $L(P,f)=\sum_{i=1}^n m_i\Delta x_i$ 这个和不大于原来的 面积，下和 下积分 $\bar{\int_a^b} f dx = \inf U(P,f)$ 上和的下确界, 称作 upper Riemann integrals of f $\underline{\int}_a^b f dx = \sup L(P,f)$ 下和的上确界 ,称作 lower Riemann integrals of f (这个tex怎么打啊?? over [a,b] 如果 upper = lower ,那么 称f is Riemann-integrable on [a,b] , $f\in \mathscr{R}$ ,, (mathscr) 记作$\int_a^b f(x) dx$ 因为假设 $f$ is a bounded real function, 所以存在$m,M$, 使得$m \le f([a,b])\le M$ $m(b-a)\le L(P,f)\le U(P,f) \le M(b-a)$ 注意的是，这个条件 并不要求 黎曼积分存在，这是描述f上下界与 下和 上和 的大小关系 也就是有界函数f,上积分和下积分都有定义</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>Walter Rudin 数学分析原理 5 微分法</title><link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_5/"/><id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_5/</id><published>2025-02-17T00:00:00Z</published><updated>2025-02-17T00:00:00Z</updated><summary type="html">微分法 differentiation 实函数中的导数 the derivative of a real function 5.1 Let f be defined (and real-valued) on [a,b], For any x in [a,b] form the quotient
+$\phi(t)=\frac{f(t)-f(x)}{t-x}, a &lt; t &lt; b,t\neq x$ define: $f'(x)=\lim_{t\to x} \phi(t)$ 需要右侧存在， called the derivative导函数 of f 如果 $f'(x)$ 在点x定义, 称f is differentiable at x, 如果 逐点 differentiable, 则称E上 differentiable 类似的，可以在点讨论 导函数左右极限，可以引出左导数右导数</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>Walter Rudin 数学分析原理 4 连续性</title><link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_4/"/><id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_4/</id><published>2025-02-10T00:00:00Z</published><updated>2025-02-10T00:00:00Z</updated><summary type="html">连续性 continuity 函数的极限 limit of functions 4.1 X,Y是度量空间, $E\subset X$,f maps E into Y，p是E的极限点. We write $f(x) \to q$ as $x \to p$, or
+$\lim_{x\to p} f(x)=q$ 这里是 可以在度量空间X通过控制p的距离（邻域）$0 注意1: $p\in X$ 不一定$p\in E$, 注意2: 关注的是邻域 不含中心点的 $0 &lt; d_X(x,p)$, 所以 $f(p)\neq \lim_{x\to p}f(x)$ 也是可能的</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>Walter Rudin 数学分析原理 3 数列与级数</title><link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_3/"/><id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_3/</id><published>2025-02-03T00:00:00Z</published><updated>2025-02-03T00:00:00Z</updated><summary type="html">数列与级数 numerical sequences and series 收敛序列 convergent sequences 3.1 数列收敛converge，能找到p，对于任意给定距离需求，可以通过N来控制 $|a_{n&gt;N}-p|&lt;$距离需求
+否则 diverge</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>Walter Rudin 数学分析原理 2 基础拓扑</title><link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_2/"/><id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_2/</id><published>2025-01-27T00:00:00Z</published><updated>2025-01-27T00:00:00Z</updated><summary type="html">基础拓扑 Basic topology 有限集、可数集和不可数集 2.1 A,B 都是 sets, A中x和B中一个元素关联associated, f(x)表示，f is said to be a function from A to B(or mapping of A into B).
+the set A is called the domain of f(we also say f is defined on A) and the elements f(x) are called the values of f. the set of all values of f is called the range of f</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>Walter Rudin 数学分析原理 1 实数系与复数系</title><link href="https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_1/"/><id>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_1/</id><published>2025-01-20T00:00:00Z</published><updated>2025-01-20T00:00:00Z</updated><summary type="html">isbn
+中文 9787111134176 英文 9787111619543 前言 受众：数学专业高年级，或一年级研究生</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>概率论基础教程</title><link href="https://yexiaorain.github.io/Math/A_First_Course_in_Probability/"/><id>https://yexiaorain.github.io/Math/A_First_Course_in_Probability/</id><published>2025-01-07T00:00:00Z</published><updated>2025-01-07T00:00:00Z</updated><summary type="html">前置知识：微积分
+9版
+isbn 9787111447894
+推荐：
+专业名词出现时有对应英文 有小结 例题, 感觉选得也挺好的 习题 （部分有答案，感觉选题不算紧凑偏题海） 理论习题 (有提示) 自检习题 （部分有答案，感觉选题不算紧凑偏题海）</summary><category term="概率论" scheme="https://yexiaorain.github.io/Math/categories/%E6%A6%82%E7%8E%87%E8%AE%BA/"/><category term="概率论" scheme="https://yexiaorain.github.io/Math/tags/%E6%A6%82%E7%8E%87%E8%AE%BA/"/></entry><entry><title>普林斯顿 概率论读本</title><link href="https://yexiaorain.github.io/Math/the_probability_lifesaver/"/><id>https://yexiaorain.github.io/Math/the_probability_lifesaver/</id><published>2025-01-01T00:00:00Z</published><updated>2025-01-01T00:00:00Z</updated><summary type="html">前置知识：微积分， 看了下有些结论需要依赖复分析的结果
+isbn 9787115543776
+优点：
+脉络很好，非常喜欢整体性， 缺点：
+有习题 无直接的答案，好像也没有答案书 很多专业名词出现时没有对应英文</summary><category term="概率论" scheme="https://yexiaorain.github.io/Math/categories/%E6%A6%82%E7%8E%87%E8%AE%BA/"/><category term="概率论" scheme="https://yexiaorain.github.io/Math/tags/%E6%A6%82%E7%8E%87%E8%AE%BA/"/></entry><entry><title>普林斯顿 数学分析读本</title><link href="https://yexiaorain.github.io/Math/the_real_analysis_lifesaver/"/><id>https://yexiaorain.github.io/Math/the_real_analysis_lifesaver/</id><published>2024-12-20T00:00:00Z</published><updated>2024-12-20T00:00:00Z</updated><summary type="html">isbn 9787115543844
+这英文是 real analysis, 后缀是 all the tools you need to understand proofs
+据说有视频课 calclifesaver.com</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>普林斯顿 微积分读本</title><link href="https://yexiaorain.github.io/Math/the_calculus_lifesaver/"/><id>https://yexiaorain.github.io/Math/the_calculus_lifesaver/</id><published>2024-12-20T00:00:00Z</published><updated>2024-12-20T00:00:00Z</updated><summary type="html">isbn 978711543559
+据说有视频课 calclifesaver.com</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="微积分" scheme="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/"/></entry><entry><title>牛顿恒等式</title><link href="https://yexiaorain.github.io/Math/newton_identities/"/><id>https://yexiaorain.github.io/Math/newton_identities/</id><published>2024-10-21T00:00:00Z</published><updated>2024-10-21T00:00:00Z</updated><summary type="html">问题 TLDR: 更系统的内容 在 高等代数 7.10 多项式环-对称多项式
+问题1 $x=1$
+$x^2=?$
+$x^m=?, m \ge 1, m \in \mathbb{Z}$
+问题2 $x+y=1$
+$x^2+y^2=2$
+$x^3+y^3=?$
+$x^m+y^m=?, m \ge 2, m \in \mathbb{Z}$
+问题3 $x+y+z=1$
+$x^2+y^2+z^2=2$
+$x^3+y^3+z^3=3$
+$x^4+y^4+z^4=?$
+$x^m+y^m+z^m=?, m \ge 3, m \in \mathbb{Z}$
+问题n $\sum_{i=0}^n x_i=1$
+$\sum_{i=0}^n x_i^2=2$
+$\cdots$
+$\sum_{i=0}^n x_i^n=n$
+$\sum_{i=0}^n x_i^{n+1}=?$
+$\sum_{i=0}^n x_i^{m}=?, m \ge n, m \in \mathbb{Z}$
+TLDR
+例如3阶 已知
+$S_i=x^i+y^i+z^i$
+$c_0=n$
+$\displaystyle c_k=-\frac{\sum_{i=1}^k S_i c_{k-i}}{k}, k\le n$
+例如 3阶 $X=[-\frac{c_1}{c_0},-\frac{c_2}{c_0},-\frac{c_3}{c_0};1,0,0;0,1,0]$
+[V,D]=eig(X) % D是对角特征值矩阵，V是特征向量对应位置组成的矩阵 $x^k+y^k+z^k = S_k = [1;0;0] * V * D^{k-3} * V^{-1} * [3;2;1]$</summary><category term="代数" scheme="https://yexiaorain.github.io/Math/categories/%E4%BB%A3%E6%95%B0/"/><category term="线性代数" scheme="https://yexiaorain.github.io/Math/tags/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/"/><category term="Newton_identities" scheme="https://yexiaorain.github.io/Math/tags/newton_identities/"/><category term="高等代数" scheme="https://yexiaorain.github.io/Math/tags/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/></entry><entry><title>求手算出x^3+101=y^2的正整数解</title><link href="https://yexiaorain.github.io/Math/2024-08-14-Mordell_equation/"/><id>https://yexiaorain.github.io/Math/2024-08-14-Mordell_equation/</id><published>2024-08-14T00:00:00Z</published><updated>2024-08-14T00:00:00Z</updated><summary type="html">来自2009年初中数学竞赛的一道题</summary><category term="数论" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E8%AE%BA/"/><category term="Mordell_s_equation" scheme="https://yexiaorain.github.io/Math/tags/Mordell_s_equation/"/><category term="数论" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E8%AE%BA/"/></entry><entry><title>MIT18.06线性代数</title><link href="https://yexiaorain.github.io/Math/MIT_18.06_linear_algebra/"/><id>https://yexiaorain.github.io/Math/MIT_18.06_linear_algebra/</id><published>2024-03-23T00:00:00Z</published><updated>2024-03-23T00:00:00Z</updated><summary type="html">MIT 线性代数公开课 http://web.mit.edu/18.06
+https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8
+https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/download/</summary><category term="线性代数" scheme="https://yexiaorain.github.io/Math/categories/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/"/><category term="线性代数" scheme="https://yexiaorain.github.io/Math/tags/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/"/><category term="MIT" scheme="https://yexiaorain.github.io/Math/tags/MIT/"/></entry><entry><title>魔方</title><link href="https://yexiaorain.github.io/Math/rubicks_cube/"/><id>https://yexiaorain.github.io/Math/rubicks_cube/</id><published>2023-08-31T00:00:00Z</published><updated>2023-08-31T00:00:00Z</updated><summary type="html">魔方 不知道魔方公式的情况下,用数学解决魔方</summary><category term="魔方" scheme="https://yexiaorain.github.io/Math/categories/%E9%AD%94%E6%96%B9/"/><category term="魔方" scheme="https://yexiaorain.github.io/Math/tags/%E9%AD%94%E6%96%B9/"/></entry><entry><title>立直麻将 麻雀（マージャン）</title><link href="https://yexiaorain.github.io/Math/2023-07-23-Japanese_Mahjong/"/><id>https://yexiaorain.github.io/Math/2023-07-23-Japanese_Mahjong/</id><published>2023-07-23T00:00:00Z</published><updated>2023-07-23T00:00:00Z</updated><summary type="html">1.基本概念 2.初级进阶 3.概率分析</summary><category term="游戏" scheme="https://yexiaorain.github.io/Math/categories/%E6%B8%B8%E6%88%8F/"/><category term="立直麻将" scheme="https://yexiaorain.github.io/Math/categories/%E7%AB%8B%E7%9B%B4%E9%BA%BB%E5%B0%86/"/><category term="游戏" scheme="https://yexiaorain.github.io/Math/tags/%E6%B8%B8%E6%88%8F/"/><category term="立直麻将" scheme="https://yexiaorain.github.io/Math/tags/%E7%AB%8B%E7%9B%B4%E9%BA%BB%E5%B0%86/"/></entry><entry><title>数论基础 四 同余</title><link href="https://yexiaorain.github.io/Math/number_theory_4/"/><id>https://yexiaorain.github.io/Math/number_theory_4/</id><published>2023-03-23T00:00:00Z</published><updated>2023-03-23T00:00:00Z</updated><summary type="html">1.概念及基本性质, 2.剩余类及剩余系 3. 同余方程的一般概念，一次同余方程 4. 孙子定理 5. 多项式的恒等同余 6. 模p的高次同余方程</summary><category term="数论" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E8%AE%BA/"/><category term="数论基础" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E8%AE%BA%E5%9F%BA%E7%A1%80/"/><category term="数论基础" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E8%AE%BA%E5%9F%BA%E7%A1%80/"/><category term="欧拉定理" scheme="https://yexiaorain.github.io/Math/tags/%E6%AC%A7%E6%8B%89%E5%AE%9A%E7%90%86/"/><category term="费马小定理" scheme="https://yexiaorain.github.io/Math/tags/%E8%B4%B9%E9%A9%AC%E5%B0%8F%E5%AE%9A%E7%90%86/"/></entry><entry><title>数论基础 三 素数分布的一些初等结果</title><link href="https://yexiaorain.github.io/Math/number_theory_3/"/><id>https://yexiaorain.github.io/Math/number_theory_3/</id><published>2023-03-17T00:00:00Z</published><updated>2023-03-17T00:00:00Z</updated><summary type="html">1.函数$\pi(x)$ 2.Chebyshev定理 3.函数$\omega(n)$与$\Omega(n)$ 4.Bertrand 假设 5.函数M(x) 6.函数L(x)</summary><category term="数论" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E8%AE%BA/"/><category term="数论基础" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E8%AE%BA%E5%9F%BA%E7%A1%80/"/><category term="数论基础" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E8%AE%BA%E5%9F%BA%E7%A1%80/"/><category term="$\Pi(x)$" scheme="https://yexiaorain.github.io/Math/tags/%5Cpix/"/><category term="Chebyshev定理" scheme="https://yexiaorain.github.io/Math/tags/Chebyshev%E5%AE%9A%E7%90%86/"/><category term="$\Omega(n)$" scheme="https://yexiaorain.github.io/Math/tags/%5Comegan/"/><category term="Bertrand 假设" scheme="https://yexiaorain.github.io/Math/tags/Bertrand-%E5%81%87%E8%AE%BE/"/><category term="M(x)" scheme="https://yexiaorain.github.io/Math/tags/Mx/"/><category term="L(x)" scheme="https://yexiaorain.github.io/Math/tags/Lx/"/></entry><entry><title>数论基础 二 数论函数</title><link href="https://yexiaorain.github.io/Math/number_theory_2/"/><id>https://yexiaorain.github.io/Math/number_theory_2/</id><published>2023-03-16T00:00:00Z</published><updated>2023-03-16T00:00:00Z</updated><summary type="html">1. 数论函数举例 2. Dirichlet 乘积 3. 可乘函数 4. 阶的估计 5. 广义Dirichlet乘积</summary><category term="数论" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E8%AE%BA/"/><category term="数论基础" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E8%AE%BA%E5%9F%BA%E7%A1%80/"/><category term="数论基础" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E8%AE%BA%E5%9F%BA%E7%A1%80/"/><category term="Dirichlet乘积" scheme="https://yexiaorain.github.io/Math/tags/Dirichlet%E4%B9%98%E7%A7%AF/"/><category term="Dirichlet逆" scheme="https://yexiaorain.github.io/Math/tags/Dirichlet%E9%80%86/"/><category term="可乘函数" scheme="https://yexiaorain.github.io/Math/tags/%E5%8F%AF%E4%B9%98%E5%87%BD%E6%95%B0/"/><category term="完全可乘函数" scheme="https://yexiaorain.github.io/Math/tags/%E5%AE%8C%E5%85%A8%E5%8F%AF%E4%B9%98%E5%87%BD%E6%95%B0/"/><category term="Mobius变换" scheme="https://yexiaorain.github.io/Math/tags/Mobius%E5%8F%98%E6%8D%A2/"/><category term="Mobius反演" scheme="https://yexiaorain.github.io/Math/tags/Mobius%E5%8F%8D%E6%BC%94/"/></entry><entry><title>数论基础 一 整数的可除性</title><link href="https://yexiaorain.github.io/Math/number_theory_1/"/><id>https://yexiaorain.github.io/Math/number_theory_1/</id><published>2023-03-15T00:00:00Z</published><updated>2023-03-15T00:00:00Z</updated><summary type="html">1. 整除，带余数除法 2. 最大公约数,最小公倍数 3. 辗转相除法 4.一次不定方程 5. 函数[x], {x}</summary><category term="数论" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E8%AE%BA/"/><category term="数论基础" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E8%AE%BA%E5%9F%BA%E7%A1%80/"/><category term="数论基础" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E8%AE%BA%E5%9F%BA%E7%A1%80/"/><category term="辗转相除" scheme="https://yexiaorain.github.io/Math/tags/%E8%BE%97%E8%BD%AC%E7%9B%B8%E9%99%A4/"/><category term="Gcd" scheme="https://yexiaorain.github.io/Math/tags/gcd/"/><category term="Lcm" scheme="https://yexiaorain.github.io/Math/tags/lcm/"/><category term="归纳法" scheme="https://yexiaorain.github.io/Math/tags/%E5%BD%92%E7%BA%B3%E6%B3%95/"/><category term="Exgcd" scheme="https://yexiaorain.github.io/Math/tags/exgcd/"/><category term="Beatty’s Theorem" scheme="https://yexiaorain.github.io/Math/tags/Beattys-theorem/"/><category term="Legendre’s Formula" scheme="https://yexiaorain.github.io/Math/tags/Legendres-formula/"/></entry><entry><title>Fermat's two square theorem</title><link href="https://yexiaorain.github.io/Math/Fermat_s_two_square_theorem/"/><id>https://yexiaorain.github.io/Math/Fermat_s_two_square_theorem/</id><published>2023-03-13T00:00:00Z</published><updated>2023-03-13T00:00:00Z</updated><summary type="html">Fermat's 两平方数定理:能被表示成平方和的奇素数是所有形如4k+1的奇素数</summary><category term="数论" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E8%AE%BA/"/><category term="Fermat" scheme="https://yexiaorain.github.io/Math/tags/Fermat/"/><category term="平方和定理" scheme="https://yexiaorain.github.io/Math/tags/%E5%B9%B3%E6%96%B9%E5%92%8C%E5%AE%9A%E7%90%86/"/></entry><entry><title>高等代数 十 具有度量的线性空间</title><link href="https://yexiaorain.github.io/Math/Advanced_algebra_11/"/><id>https://yexiaorain.github.io/Math/Advanced_algebra_11/</id><published>2022-08-21T00:00:00Z</published><updated>2022-08-21T00:00:00Z</updated><summary type="html">视频 p145 - 151 （最后有一个整个学期回顾）
+多重线性代数</summary><category term="高等代数" scheme="https://yexiaorain.github.io/Math/categories/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="高等代数" scheme="https://yexiaorain.github.io/Math/tags/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="多重线性映射" scheme="https://yexiaorain.github.io/Math/tags/%E5%A4%9A%E9%87%8D%E7%BA%BF%E6%80%A7%E6%98%A0%E5%B0%84/"/><category term="正惯性指数" scheme="https://yexiaorain.github.io/Math/tags/%E6%AD%A3%E6%83%AF%E6%80%A7%E6%8C%87%E6%95%B0/"/></entry><entry><title>高等代数 十 具有度量的线性空间</title><link href="https://yexiaorain.github.io/Math/Advanced_algebra_10/"/><id>https://yexiaorain.github.io/Math/Advanced_algebra_10/</id><published>2022-08-20T00:00:00Z</published><updated>2022-08-20T00:00:00Z</updated><summary type="html">视频121-144
+具有度量的线性空间 考虑在线性空间中 增加长度而概念</summary><category term="高等代数" scheme="https://yexiaorain.github.io/Math/categories/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="高等代数" scheme="https://yexiaorain.github.io/Math/tags/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="双线性函数" scheme="https://yexiaorain.github.io/Math/tags/%E5%8F%8C%E7%BA%BF%E6%80%A7%E5%87%BD%E6%95%B0/"/><category term="欧几里得空间" scheme="https://yexiaorain.github.io/Math/tags/%E6%AC%A7%E5%87%A0%E9%87%8C%E5%BE%97%E7%A9%BA%E9%97%B4/"/><category term="正交变换" scheme="https://yexiaorain.github.io/Math/tags/%E6%AD%A3%E4%BA%A4%E5%8F%98%E6%8D%A2/"/><category term="对称变换" scheme="https://yexiaorain.github.io/Math/tags/%E5%AF%B9%E7%A7%B0%E5%8F%98%E6%8D%A2/"/><category term="酉空间" scheme="https://yexiaorain.github.io/Math/tags/%E9%85%89%E7%A9%BA%E9%97%B4/"/><category term="酉变换" scheme="https://yexiaorain.github.io/Math/tags/%E9%85%89%E5%8F%98%E6%8D%A2/"/><category term="Hermite变换" scheme="https://yexiaorain.github.io/Math/tags/Hermite%E5%8F%98%E6%8D%A2/"/></entry><entry><title>高等代数 九 线性空间</title><link href="https://yexiaorain.github.io/Math/Advanced_algebra_9/"/><id>https://yexiaorain.github.io/Math/Advanced_algebra_9/</id><published>2022-08-19T00:00:00Z</published><updated>2022-08-19T00:00:00Z</updated><summary type="html">视频 86-120
+线性映射 研究 线性映射的运算： 线性映射作为映射，可以做乘法运算，乘积仍是线性映射，还可以定义线性映射的加法和纯法 研究 线 线性映射的整体结构： 线性映射的运算，域F上 V到V&amp;rsquo;的所有线性映射组成的集合，记作Hom(V,V&amp;rsquo;), 对于线性映射的加法和纯量乘法，成为域F上的一个线性空间，V上所有线性变换组成的集合Hom(V,V) （自身到自身） 即是域F上的线性空间，又是一个有单位元的环 研究线性映射的 核 与 象， V到V&amp;rsquo;的线性映射A的核 Ker A是一V的一个子空间，A的象Im A是V&amp;rsquo;的一个子空间. 线性映射A的核Ker A可以用来研究线性空间V的结构 研究线性映射和线性变换的矩阵表示。 V上的线性函数以及V的对偶空间V&amp;rsquo; (他是V上所有线性函数组成的线性空间)</summary><category term="高等代数" scheme="https://yexiaorain.github.io/Math/categories/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="高等代数" scheme="https://yexiaorain.github.io/Math/tags/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="线性映射" scheme="https://yexiaorain.github.io/Math/tags/%E7%BA%BF%E6%80%A7%E6%98%A0%E5%B0%84/"/><category term="不变子空间" scheme="https://yexiaorain.github.io/Math/tags/%E4%B8%8D%E5%8F%98%E5%AD%90%E7%A9%BA%E9%97%B4/"/><category term="Hamiton-Cayley定理" scheme="https://yexiaorain.github.io/Math/tags/Hamiton-Cayley%E5%AE%9A%E7%90%86/"/><category term="Jordan标准型" scheme="https://yexiaorain.github.io/Math/tags/Jordan%E6%A0%87%E5%87%86%E5%9E%8B/"/></entry><entry><title>高等代数 八 线性空间</title><link href="https://yexiaorain.github.io/Math/Advanced_algebra_8/"/><id>https://yexiaorain.github.io/Math/Advanced_algebra_8/</id><published>2022-08-18T00:00:00Z</published><updated>2022-08-18T00:00:00Z</updated><summary type="html">视频 42-54
+线性空间 上来就是我非常讨厌的表达式 $A(\alpha+\beta)=A(\alpha)+A(\beta)$
+$A:V\to V'$
+$\alpha,\beta \in V$
+一个我更喜欢的是 $A(\alpha+_{V}\beta)=A(\alpha)+_{V'}A(\beta)$
+即使这样，也不够完全，因为$V$和$V'$ 里都可以 按你需要定义 加法, 也就是对于$V$你可以定义多种加法 一个我更喜欢的是 $A(\alpha+_{S_1}\beta)=A(\alpha)+_{S_2}A(\beta)$ 这样强调两个加法的不同，是两个线性空间中具体的加法 或者 $A(\alpha+\beta)=A(\alpha)\oplus A(\beta)$ 也是强调两个加法的不同 $A(k \cdot_{S_1}\alpha)=k\cdot_{S_2} A(\alpha), k\in F$ 那么有加，数量乘法 映射，那么这是一个线性映射</summary><category term="高等代数" scheme="https://yexiaorain.github.io/Math/categories/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="高等代数" scheme="https://yexiaorain.github.io/Math/tags/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="线性空间" scheme="https://yexiaorain.github.io/Math/tags/%E7%BA%BF%E6%80%A7%E7%A9%BA%E9%97%B4/"/><category term="直和" scheme="https://yexiaorain.github.io/Math/tags/%E7%9B%B4%E5%92%8C/"/><category term="线性空间同构" scheme="https://yexiaorain.github.io/Math/tags/%E7%BA%BF%E6%80%A7%E7%A9%BA%E9%97%B4%E5%90%8C%E6%9E%84/"/><category term="商空间" scheme="https://yexiaorain.github.io/Math/tags/%E5%95%86%E7%A9%BA%E9%97%B4/"/></entry><entry><title>高等代数 七 多项式环</title><link href="https://yexiaorain.github.io/Math/Advanced_algebra_7/"/><id>https://yexiaorain.github.io/Math/Advanced_algebra_7/</id><published>2022-08-17T00:00:00Z</published><updated>2022-08-17T00:00:00Z</updated><summary type="html">视频066-085
+多项式环 半群, 集合G,运算$\oplus$， 例如: 正整数 与 加法
+封闭性: $\forall a,b \in G, a\oplus b\in G$ 结合律: $\forall a,b,c, (a\oplus b)\oplus c = a\oplus (b \oplus c)$ 幺半群： 半群+幺元: 零元（幺元）: $\forall a, 0\oplus a = a = a\oplus 0$
+例如所有非负整数 与 加法 群: 幺半群 + 逆元, $\forall a, \exists b, a\oplus b=0=b\oplus a$
+有了逆元可以 用语法糖定义减法， 例如所有整数与加法， 注意的是 加法是有交换律的 这里一个例子是 排列， S_3 = { (123),(132),(213),(231),(312),(321) }, 其中 $ijk$ 表示把第1个放到i，第2各放到j,第3各放到k $(a_1a_2a_3)\oplus (b_1b_2b_3) = (a_{b_1}a_{b_2}a_{b_3})$ 封闭性显然 因为每次取出1,2,3放回也是3个位置 幺元 (123) 逆元 $(a_1a_2a_3)$的逆元$B[a_1]=1,B[a_2]=2,B[a_3]=3$ 不满足交换律 $(a=(132))\oplus(213) = (a_2a_1a_3) =(312)$ $(a=(213))\oplus(132) = (a_1a_3a_2) =(231)$ 交换群(阿贝尔群): 群+交换律, $\forall a,b, a\oplus b=b\oplus a$
+例如所有整数与加法 环，集合G,运算$\oplus,\otimes$, 例如整数环 与 加法 乘法
+$$ 是交换群 分配率(特殊！不是群相关的性质) $\forall a,b,c, a\otimes(b\oplus c)=(a\otimes b)\oplus (a\otimes c)$ $$ 是幺半群 域, 集合G,运算$\oplus,\otimes$ 没有整数域，因为整数的幺元是1, 比如2在整数中没有逆元，有理数域
+$$ 是交换群 分配率(同上) $$ 是交换群， 除去$$的零元 均有$\otimes$ 逆元 于是可以用语法糖定义除法</summary><category term="高等代数" scheme="https://yexiaorain.github.io/Math/categories/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="高等代数" scheme="https://yexiaorain.github.io/Math/tags/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="多项式环" scheme="https://yexiaorain.github.io/Math/tags/%E5%A4%9A%E9%A1%B9%E5%BC%8F%E7%8E%AF/"/><category term="结式" scheme="https://yexiaorain.github.io/Math/tags/%E7%BB%93%E5%BC%8F/"/></entry><entry><title>高等代数 六 二次型 矩阵的合同</title><link href="https://yexiaorain.github.io/Math/Advanced_algebra_6/"/><id>https://yexiaorain.github.io/Math/Advanced_algebra_6/</id><published>2022-08-16T00:00:00Z</published><updated>2022-08-16T00:00:00Z</updated><summary type="html">二次型，矩阵的合同 把$f(x_1,\cdots,x_n)=\sum_{i=1}^n\sum_{j=1}^n a_{ij}x_ix_j$ 表示成对称矩阵A, 其中$a_{ij} = a_{ji}$
+则称A是二次型矩阵, 显然它唯一，非对角的系数是
+$f()=x^TAx$
+若 $x=Cy$,且$C$可逆，那么陈果一个非退化线性替换，（简单说可以换回来一一对应
+$f()=(Cy)^TA(Cy)=y^T(C^TAC)y$
+定义2. $x^TAx$和$y^TBy$ 如果能通过$x=Cy$得到，其中$C$是可逆的，那么这两个二次型等价,
+=&amp;gt; $A$和$B$合同 标准型 转化成$\Lambda$ 特征值对角阵 $=\sum_{i=1}^n \lambda_iy_i^2$ 这里实际上就是 多元二次表达式的配方，因为 最初的变换 行变换对应消行，列变换对应新增变量（配变量），而这里是一种行列空间同步变化的过程 标准型 中 rank = 非零特征值个数</summary><category term="高等代数" scheme="https://yexiaorain.github.io/Math/categories/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="高等代数" scheme="https://yexiaorain.github.io/Math/tags/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="二次型" scheme="https://yexiaorain.github.io/Math/tags/%E4%BA%8C%E6%AC%A1%E5%9E%8B/"/><category term="矩阵的合同" scheme="https://yexiaorain.github.io/Math/tags/%E7%9F%A9%E9%98%B5%E7%9A%84%E5%90%88%E5%90%8C/"/><category term="正定矩阵" scheme="https://yexiaorain.github.io/Math/tags/%E6%AD%A3%E5%AE%9A%E7%9F%A9%E9%98%B5/"/></entry><entry><title>高等代数 五 矩阵的相抵与相似</title><link href="https://yexiaorain.github.io/Math/Advanced_algebra_5/"/><id>https://yexiaorain.github.io/Math/Advanced_algebra_5/</id><published>2022-08-15T00:00:00Z</published><updated>2022-08-15T00:00:00Z</updated><summary type="html">矩阵的相抵与相似 没有视频课？？？
+希望把矩阵分类
+定义1, S非空集合, $W$是$S\times S$的一个子集,叫做二元关系, $(a,b)\in W$,那么称它们有该二元关系$aWb,a\sim b$</summary><category term="高等代数" scheme="https://yexiaorain.github.io/Math/categories/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="高等代数" scheme="https://yexiaorain.github.io/Math/tags/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="矩阵相抵" scheme="https://yexiaorain.github.io/Math/tags/%E7%9F%A9%E9%98%B5%E7%9B%B8%E6%8A%B5/"/><category term="矩阵相似" scheme="https://yexiaorain.github.io/Math/tags/%E7%9F%A9%E9%98%B5%E7%9B%B8%E4%BC%BC/"/><category term="广义逆矩阵" scheme="https://yexiaorain.github.io/Math/tags/%E5%B9%BF%E4%B9%89%E9%80%86%E7%9F%A9%E9%98%B5/"/><category term="Penrose方程组" scheme="https://yexiaorain.github.io/Math/tags/Penrose%E6%96%B9%E7%A8%8B%E7%BB%84/"/><category term="特征值" scheme="https://yexiaorain.github.io/Math/tags/%E7%89%B9%E5%BE%81%E5%80%BC/"/><category term="特征向量" scheme="https://yexiaorain.github.io/Math/tags/%E7%89%B9%E5%BE%81%E5%90%91%E9%87%8F/"/><category term="可对角化" scheme="https://yexiaorain.github.io/Math/tags/%E5%8F%AF%E5%AF%B9%E8%A7%92%E5%8C%96/"/><category term="实对称矩阵" scheme="https://yexiaorain.github.io/Math/tags/%E5%AE%9E%E5%AF%B9%E7%A7%B0%E7%9F%A9%E9%98%B5/"/></entry><entry><title>高等代数 四 矩阵的运算</title><link href="https://yexiaorain.github.io/Math/Advanced_algebra_4/"/><id>https://yexiaorain.github.io/Math/Advanced_algebra_4/</id><published>2022-08-14T00:00:00Z</published><updated>2022-08-14T00:00:00Z</updated><summary type="html">矩阵的运算 P55-65
+矩阵和 $C=A+B, C_{ij}=A_{ij}+B_{ij}$
+矩阵乘 $C=AB, C_{ij}=\sum_{k} A_{ik}B_{kj}$</summary><category term="高等代数" scheme="https://yexiaorain.github.io/Math/categories/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="高等代数" scheme="https://yexiaorain.github.io/Math/tags/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="矩阵乘法" scheme="https://yexiaorain.github.io/Math/tags/%E7%9F%A9%E9%98%B5%E4%B9%98%E6%B3%95/"/><category term="可逆矩阵" scheme="https://yexiaorain.github.io/Math/tags/%E5%8F%AF%E9%80%86%E7%9F%A9%E9%98%B5/"/><category term="BInet-Cauthy" scheme="https://yexiaorain.github.io/Math/tags/BInet-Cauthy/"/><category term="分块矩阵" scheme="https://yexiaorain.github.io/Math/tags/%E5%88%86%E5%9D%97%E7%9F%A9%E9%98%B5/"/></entry><entry><title>高等代数 三 n维向量空间$K^n$</title><link href="https://yexiaorain.github.io/Math/Advanced_algebra_3/"/><id>https://yexiaorain.github.io/Math/Advanced_algebra_3/</id><published>2022-08-13T00:00:00Z</published><updated>2022-08-13T00:00:00Z</updated><summary type="html">n维向量空间$K^n$ P19-P55
+定义 $K^n:=\lbrace (a_1,a_2,\cdots,a_n) | a_i\in K,i=1,2,\cdots,n \rbrace$
+其中$K$是数域
+规定:
+向量相等:对应位置元素相等 向量相加:对应位置元素相加 数量乘法:所有元素乘上k倍 零向量:所有元素都为0</summary><category term="高等代数" scheme="https://yexiaorain.github.io/Math/categories/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="高等代数" scheme="https://yexiaorain.github.io/Math/tags/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="向量空间" scheme="https://yexiaorain.github.io/Math/tags/%E5%90%91%E9%87%8F%E7%A9%BA%E9%97%B4/"/><category term="线性空间" scheme="https://yexiaorain.github.io/Math/tags/%E7%BA%BF%E6%80%A7%E7%A9%BA%E9%97%B4/"/><category term="矩阵的秩" scheme="https://yexiaorain.github.io/Math/tags/%E7%9F%A9%E9%98%B5%E7%9A%84%E7%A7%A9/"/></entry><entry><title>高等代数 二 行列式</title><link href="https://yexiaorain.github.io/Math/Advanced_algebra_2/"/><id>https://yexiaorain.github.io/Math/Advanced_algebra_2/</id><published>2022-08-12T00:00:00Z</published><updated>2022-08-12T00:00:00Z</updated><summary type="html">第2章 行列式 视频 p8~p18
+希望不做消元探索矩阵性质 考虑2阶矩阵有唯一解充要, 定义行列式代数表达式和符号记法 从2阶拓展到n阶的表达式定义和符号技法(n元排列知识,交换操作与逆序对性质) 相关性质研究(转置,交换,倍数一行, 倍数一行加到另一行上) 为什么要行列式 在没有行列式时, 只有对方程组的系数矩阵消元以后,才知道解的情况, 期望不需要处理矩阵,就能知道相关性质</summary><category term="高等代数" scheme="https://yexiaorain.github.io/Math/categories/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="高等代数" scheme="https://yexiaorain.github.io/Math/tags/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="克莱姆法则" scheme="https://yexiaorain.github.io/Math/tags/%E5%85%8B%E8%8E%B1%E5%A7%86%E6%B3%95%E5%88%99/"/><category term="行列式" scheme="https://yexiaorain.github.io/Math/tags/%E8%A1%8C%E5%88%97%E5%BC%8F/"/></entry><entry><title>高等代数 一 线性方程组的解法</title><link href="https://yexiaorain.github.io/Math/Advanced_algebra_1/"/><id>https://yexiaorain.github.io/Math/Advanced_algebra_1/</id><published>2022-08-11T00:00:00Z</published><updated>2022-08-11T00:00:00Z</updated><summary type="html">第1章 线性方程组的解法 视频 p3~p7
+什么是线性代数 数 代数 方程 方程组 系数矩阵</summary><category term="高等代数" scheme="https://yexiaorain.github.io/Math/categories/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="高等代数" scheme="https://yexiaorain.github.io/Math/tags/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="Rref" scheme="https://yexiaorain.github.io/Math/tags/rref/"/></entry><entry><title>高等代数 零 汇总以及其它</title><link href="https://yexiaorain.github.io/Math/Advanced_algebra_0/"/><id>https://yexiaorain.github.io/Math/Advanced_algebra_0/</id><published>2022-08-10T00:00:00Z</published><updated>2022-08-10T00:00:00Z</updated><summary type="html">ISBN 978-7-302-22518-8
+b站: https://www.bilibili.com/video/BV1jR4y1M78W
+b站有个很大的问题，虽然有合集 分p,但是评论区竟然没有 按视频的评论区！？真的有够离谱, 这种评论区对于这种视频真的零作用。
+另外一个是 视频课 没有 书上的内容全</summary><category term="高等代数" scheme="https://yexiaorain.github.io/Math/categories/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/><category term="高等代数" scheme="https://yexiaorain.github.io/Math/tags/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/"/></entry><entry><title>数学分析 CheatSheet</title><link href="https://yexiaorain.github.io/Math/Mathematical_analysis-cheatsheet/"/><id>https://yexiaorain.github.io/Math/Mathematical_analysis-cheatsheet/</id><published>2022-07-02T01:01:07Z</published><updated>2022-07-02T01:01:07Z</updated><summary type="html">函数 三角横等式
+$\tan^2x+1=\sec^2x$
+$\sinh x = \frac{e^x}{2} - \frac{e^{-x}}{2}$
+$\cosh x = \frac{e^x}{2} + \frac{e^{-x}}{2} = \sqrt{1+\sinh^2x}$
+$sech(x) = \frac{2}{e^x + e^{-x}}$
+$sin(x)cos(y) = \frac{sin(x+y) + sin(x-y)}{2}$
+$sin(x)sin(y) = \frac{cos(x-y) - cos(x+y)}{2}$
+$cos(x)cos(y) = \frac{cos(x-y) + cos(x+y)}{2}$
+$sin(x) + sin(y) = 2sin(\frac{x+y}{2})cos(\frac{x-y}{2})$
+$cos(x) + cos(y) = 2cos(\frac{x+y}{2})cos(\frac{x-y}{2})$
+$cos(x) - cos(y) = -2sin(\frac{x+y}{2})cos(\frac{x-y}{2})$</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="CheatSheet" scheme="https://yexiaorain.github.io/Math/tags/CheatSheet/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>甜甜圈数学 from 2006</title><link href="https://yexiaorain.github.io/Math/2021-12-31-donut/"/><id>https://yexiaorain.github.io/Math/2021-12-31-donut/</id><published>2021-12-31T10:37:14Z</published><updated>2021-12-31T10:37:14Z</updated><summary type="html">本文尽量逐句翻译 代码1 donut.c:
+k;double sin() ,cos();main(){float A= 0,B=0,i,j,z[1760];char b[ 1760];printf(&amp;#34;\x1b[2J&amp;#34;);for(;; ){memset(b,32,1760);memset(z,0,7040) ;for(j=0;6.28&amp;gt;j;j+=0.07)for(i=0;6.28 &amp;gt;i;i+=0.02){float c=sin(i),d=cos(j),e= sin(A),f=sin(j),g=cos(A),h=d+2,D=1/(c* h*e+f*g+5),l=cos (i),m=cos(B),n=s\ in(B),t=c*h*g-f* e;int x=40+30*D* (l*h*m-t*n),y= 12+15*D*(l*h*n +t*m),o=x+80*y, N=8*((f*e-c*d*g )*m-c*d*e-f*g-l *d*n);if(22&amp;gt;y&amp;amp;&amp;amp; y&amp;gt;0&amp;amp;&amp;amp;x&amp;gt;0&amp;amp;&amp;amp;80&amp;gt;x&amp;amp;&amp;amp;D&amp;gt;z[o]){z[o]=D;;;b[o]= &amp;#34;.,-~:;=!*#$@&amp;#34;[N&amp;gt;0?N:0];}}/*#****!!-*/ printf(&amp;#34;\x1b[H&amp;#34;);for(k=0;1761&amp;gt;k;k++) putchar(k%80?b[k]:10);A+=0.04;B+= 0.02;}}/*****####*******!!=;:~ ~::==!!!**********!!!==::- .,~~;;;========;;;:~-. ..,--------,*/ gcc -o donut donut.c -lm &amp;amp;&amp;amp; ./donut
+这是作者第一次尝试混淆C代码, 这个版本是相对简单优雅的
+代码2 注意 下面13行,因为我本地的hexo相关工具不能正确工作,为了尽可能展示代码,我在&amp;lt;和.之间加了一个空格,实际上是没有空格的,所以如果从这里拷贝代码,记得去掉多出的空格
+_,x,y,o ,N;char b[1840] ;p(n,c) {for(;n --;x++) c==10?y +=80,x= o-1:x&amp;gt;= 0?80&amp;gt;x? c!=&amp;#39;~&amp;#39;? b[y+x]= c:0:0:0 ;}c(q,l ,r,o,v) char*l, *r;{for (;q&amp;gt;=0; )q=(&amp;#34;A&amp;#34; &amp;#34;YLrZ^&amp;#34; &amp;#34;w^?EX&amp;#34; &amp;#34;novne&amp;#34; &amp;#34;bYV&amp;#34; &amp;#34;dO}LE&amp;#34; &amp;#34;{yWlw&amp;#34; &amp;#34;Jl_Ja|[ur]zovpu&amp;#34; &amp;#34;&amp;#34; &amp;#34;i]e|y&amp;#34; &amp;#34;ao_Be&amp;#34; &amp;#34;osmIg}r]]r]m|wkZU}{O}&amp;#34; &amp;#34;xys]]\ x|ya|y&amp;#34; &amp;#34;sm||{uel}|r{yIcsm||ya[{uE&amp;#34; &amp;#34;{qY\ w|gGor&amp;#34; &amp;#34;VrVWioriI}Qac{{BIY[sXjjsVW]aM&amp;#34; &amp;#34;T\ tXjjss&amp;#34; &amp;#34;sV_OUkRUlSiorVXp_qOM&amp;gt;E{BadB&amp;#34;[_/6 ]- 62&amp;gt;&amp;gt;_++ %6&amp;amp;1?r[q]:l[q])-o;return q;}E(a){for ( o= x=a,y=0,_=0;1095&amp;gt;_;)a= &amp;#34; &amp;lt; .,`&amp;#39;/)(\n-&amp;#34; &amp;#34;\\_~&amp;#34;[ c (12,&amp;#34;!%*/&amp;#39;)#3&amp;#34; &amp;#34;&amp;#34; &amp;#34;+-6,8&amp;#34;,&amp;#34;\&amp;#34;(.$&amp;#34; &amp;#34;01245&amp;#34; &amp;#34; &amp;amp;79&amp;#34;,46)+14], p(&amp;#34;&amp;#34; &amp;#34;#$%&amp;amp;&amp;#39;()0:439 &amp;#34;[ c(10 , &amp;#34;&amp;amp;(*#,./1345&amp;#34; ,&amp;#34;&amp;#39;)&amp;#34; &amp;#34;+%-$02\&amp;#34;! &amp;#34;, 44)+12] -34,a); }main(k){float A=0,B= 0,i,j,z[1840]; puts(&amp;#34;&amp;#34; &amp;#34;\x1b[2J&amp;#34;);;; for(;; ){float e=sin (A), n= sin(B),g=cos( A),m= cos(B);for(k= 0;1840&amp;gt; k;k++)y=-10-k/ 80 ,o=41+(k%80-40 )* 1.3/y+n,N=A-100.0/y,b[k]=&amp;#34;.#&amp;#34;[o+N&amp;amp;1], z[k]=0; E( 80-(int)(9*B)%250);for(j=0;6.28&amp;gt;j;j +=0.07) for (i=0;6.28&amp;gt;i;i+=0.02){float c=sin( i), d= cos( j),f=sin(j),h=d+2,D=15/(c*h*e+f *g+5),l =cos(i) ,t=c*h*g-f*e;x=40+2*D*(l*h* m-t*n ),y=12+ D *(l*h*n+t*m),o=x+80*y,N =8*((f* e-c*d*g )*m -c*d*e-f*g-l*d*n) ;if(D&amp;gt;z [o])z[o ]=D,b[ o]=&amp;#34; .&amp;#34; &amp;#34;.,,-+&amp;#34; &amp;#34;+=#$@&amp;#34; [N&amp;gt;0?N: 0];;;;} printf( &amp;#34;%c[H&amp;#34;, 27);for (k=1;18 *100+41 &amp;gt;k;k++) putchar (k%80?b [k]:10) ;;;;A+= 0.053;; B+=0.03 ;;;;;}} 同样的编译和运行命令, 这次是有背景, 有弹幕的版本
+原理 2011 年,有人提起了作者的2006年的作品,有很多请求作者讲解原理的,但过去了5年,作者并不能清晰记得,所以作者打算从零开始,非常详尽的细节,希望能得到相近的结果</summary><category term="解析几何" scheme="https://yexiaorain.github.io/Math/categories/%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95/"/><category term="Math" scheme="https://yexiaorain.github.io/Math/tags/math/"/><category term="甜甜圈" scheme="https://yexiaorain.github.io/Math/tags/%E7%94%9C%E7%94%9C%E5%9C%88/"/></entry><entry><title>(p-1)!+1 = 0 (mod p) Wilson's theorem 威尔逊定理</title><link href="https://yexiaorain.github.io/Math/Wilson_s_theorem/"/><id>https://yexiaorain.github.io/Math/Wilson_s_theorem/</id><published>2021-05-21T01:01:01Z</published><updated>2021-05-21T01:01:01Z</updated><summary type="html">威尔逊定理 Wilson&amp;rsquo;s theorem
+显然 当然如果要
+(x-1)!+1 是 x 的倍数,那么x一定是质数, 否则, 阶乘部分就是x的倍数
+下证 如果是质数 则成立</summary><category term="数论" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E8%AE%BA/"/><category term="数论" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E8%AE%BA/"/></entry><entry><title>数学分析 七 典型例题 及 参考资料 速查表</title><link href="https://yexiaorain.github.io/Math/Mathematical_analysis_problems_7/"/><id>https://yexiaorain.github.io/Math/Mathematical_analysis_problems_7/</id><published>2019-08-27T00:00:00Z</published><updated>2019-08-27T00:00:00Z</updated><summary type="html">典型综合题分析 7 定理 康托定理 若函数f(x)在闭区间[a,b]上连续，则它在[a,b]上一致连续。换言之，在闭区间上连续的函数在该闭区间一致连续。
+采用反证法。
+假设$f(x)$在$[a,b]$上非一致连续，由非一致连续定义可知存在$\epsilon_0 &gt; 0$及两点列
+$$\{x'_n\}$$ 和
+$$\{x''_n\}$$ ，
+$$x'_n,x''_n\in[a,b]$$ ，满足
+$$$$</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="题目" scheme="https://yexiaorain.github.io/Math/tags/%E9%A2%98%E7%9B%AE/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>数学分析 六 多元函数积分学</title><link href="https://yexiaorain.github.io/Math/Mathematical_analysis_problems_6/"/><id>https://yexiaorain.github.io/Math/Mathematical_analysis_problems_6/</id><published>2019-08-26T00:00:00Z</published><updated>2019-08-26T00:00:00Z</updated><summary type="html">多元函数积分学 6 重积分的概念与性质、重积分化累次积分</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="题目" scheme="https://yexiaorain.github.io/Math/tags/%E9%A2%98%E7%9B%AE/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>数学分析 五 多元函数微分学</title><link href="https://yexiaorain.github.io/Math/Mathematical_analysis_problems_5/"/><id>https://yexiaorain.github.io/Math/Mathematical_analysis_problems_5/</id><published>2019-08-25T00:00:00Z</published><updated>2019-08-25T00:00:00Z</updated><summary type="html">多元函数微分学 5 欧式空间、多元函数的极限与连续 $\bar{E} = ((E^c)^o)^c$
+全面极限（所有方向），累次极限（先极限一部分再极限另一部分），二重极限（同时?）
+二重极限存在,对应的累次极限不一定存在
+例如lim(x,y)→(0,0)(xsin(1/y)+ysin(1/x))=0
+对应的两个累次极限limx→0(limy→0(xsin(1/y)+ysin(1/x)))和limy→0(limx→0(xsin(1/y)+ysin(1/x)))都不存在</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="题目" scheme="https://yexiaorain.github.io/Math/tags/%E9%A2%98%E7%9B%AE/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>数学分析 四 级数</title><link href="https://yexiaorain.github.io/Math/Mathematical_analysis_problems_4/"/><id>https://yexiaorain.github.io/Math/Mathematical_analysis_problems_4/</id><published>2019-08-24T00:00:00Z</published><updated>2019-08-24T00:00:00Z</updated><summary type="html">级数 4</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="题目" scheme="https://yexiaorain.github.io/Math/tags/%E9%A2%98%E7%9B%AE/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>数学分析 三 一元函数积分学</title><link href="https://yexiaorain.github.io/Math/Mathematical_analysis_problems_3/"/><id>https://yexiaorain.github.io/Math/Mathematical_analysis_problems_3/</id><published>2019-08-23T00:00:00Z</published><updated>2019-08-23T00:00:00Z</updated><summary type="html">一元函数积分学 3 不定积分和可积函数类 3.1 5.可积函数类 P124
+(1) 有理函数可分解成多项式和若干项最简真分式之和，因此有理函数一定可积分
+(2) 三角函数 总可用t=tan(pi/2)将其化为有理函数积分
+(3) 积分 R[x, ((ax+b)/(cx+d))^(1/m)],其中 (ad-bc!=0,m正整数)，令右侧为t可以代换化为有理函数积分
+(4) 若 积分 x^m (a+bx^n)^p,只有p,(m+1)/n,(m+1)/n+p中有一个为整数时才可积分否则不可
+(5) R[x,sqrt(ax^2+bx+c)]的代换
+a&amp;gt;0 -&amp;gt; 右侧 = +-x+t
+c&amp;gt;0 -&amp;gt; 右侧 = xt+-sqrt(c)
+b^2-4ac&amp;gt;0 -&amp;gt; 右侧 = t(x-根)
+例22
+https://www.wolframalpha.com/input/?i=int+sqrt%28x%2B1%2Fx%29+dx
+常见方法和知识点 三角函数变形吃常数字，看特征，根据上面的方法进行替换，三角函数有tan(x/2)可以替换</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="题目" scheme="https://yexiaorain.github.io/Math/tags/%E9%A2%98%E7%9B%AE/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>数学分析 二 一元函数微分学</title><link href="https://yexiaorain.github.io/Math/Mathematical_analysis_problems_2/"/><id>https://yexiaorain.github.io/Math/Mathematical_analysis_problems_2/</id><published>2019-08-22T00:00:00Z</published><updated>2019-08-22T00:00:00Z</updated><summary type="html">一元函数微分学 2 导数与微分 2.1 题目 2.1.3 设$f(x)$在点$x_0$处可导,$\alpha_n$,$\beta_n$为趋于零的正数序列，求证:
+$\lim\limits_{\substack{n\rightarrow \infty }}\frac{f(x_0+\alpha_n)-f(x_0+\beta_n)}{\alpha_n-\beta_n} = f'(x_0)$</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="题目" scheme="https://yexiaorain.github.io/Math/tags/%E9%A2%98%E7%9B%AE/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry><entry><title>数学分析 一 分析基础</title><link href="https://yexiaorain.github.io/Math/Mathematical_analysis_problems_1/"/><id>https://yexiaorain.github.io/Math/Mathematical_analysis_problems_1/</id><published>2019-08-21T00:00:00Z</published><updated>2019-08-21T00:00:00Z</updated><summary type="html">分析基础 1 序列极限 1.3 题目 1.3.4 设 $$A&gt;0,x_1&gt;0,x_{n+1}=\frac12(x_n+\frac A{x_n}) (n=1,2,\dots)$$ (1) 求证: $$x_n$$ 单调下降且有下界
+(2) 求
+$$lim_{n-&gt;\infty}x_n$$</summary><category term="数学分析" scheme="https://yexiaorain.github.io/Math/categories/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/><category term="题目" scheme="https://yexiaorain.github.io/Math/tags/%E9%A2%98%E7%9B%AE/"/><category term="数学分析" scheme="https://yexiaorain.github.io/Math/tags/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"/></entry></feed>

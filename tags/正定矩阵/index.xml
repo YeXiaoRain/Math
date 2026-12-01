@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>正定矩阵 on YeXiaoRain's Math</title><link>https://yexiaorain.github.io/Math/tags/%E6%AD%A3%E5%AE%9A%E7%9F%A9%E9%98%B5/</link><description>Recent content in 正定矩阵 on YeXiaoRain's Math</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Tue, 16 Aug 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://yexiaorain.github.io/Math/tags/%E6%AD%A3%E5%AE%9A%E7%9F%A9%E9%98%B5/index.xml" rel="self" type="application/rss+xml"/><item><title>高等代数 六 二次型 矩阵的合同</title><link>https://yexiaorain.github.io/Math/Advanced_algebra_6/</link><pubDate>Tue, 16 Aug 2022 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Advanced_algebra_6/</guid><description>&lt;h1 id="二次型矩阵的合同"&gt;二次型，矩阵的合同&lt;/h1&gt;
+&lt;p&gt;把$f(x_1,\cdots,x_n)=\sum_{i=1}^n\sum_{j=1}^n a_{ij}x_ix_j$ 表示成对称矩阵A, 其中$a_{ij} = a_{ji}$&lt;/p&gt;
+&lt;p&gt;则称A是二次型矩阵, 显然它唯一，非对角的系数是&lt;/p&gt;
+&lt;p&gt;$f()=x^TAx$&lt;/p&gt;
+&lt;p&gt;若 $x=Cy$,且$C$可逆，那么陈果一个非退化线性替换，（简单说可以换回来一一对应&lt;/p&gt;
+&lt;p&gt;$f()=(Cy)^TA(Cy)=y^T(C^TAC)y$&lt;/p&gt;
+&lt;p&gt;定义2. $x^TAx$和$y^TBy$ 如果能通过$x=Cy$得到，其中$C$是可逆的，那么这两个二次型等价,&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;=&amp;gt; $A$和$B$合同&lt;/li&gt;
+&lt;li&gt;标准型 转化成$\Lambda$ 特征值对角阵 $=\sum_{i=1}^n \lambda_iy_i^2$
+&lt;ul&gt;
+&lt;li&gt;这里实际上就是 多元二次表达式的配方，因为 最初的变换 行变换对应消行，列变换对应新增变量（配变量），而这里是一种行列空间同步变化的过程&lt;/li&gt;
+&lt;li&gt;标准型 中 rank = 非零特征值个数&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>
