@@ -24,6 +24,8 @@ module:
       target: content
     - source: content/archives
       target: content/archives
+    - source: content/uncategorized
+      target: content/uncategorized
     - source: content/search.md
       target: content/search.md
 

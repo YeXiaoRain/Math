@@ -10,6 +10,11 @@
 </header>
 
 {{- if eq $type "categories" }}
+{{- /* 没有分类的文章 */}}
+{{- $uncat := slice }}
+{{- range where site.RegularPages "Type" "!=" "search" }}
+    {{- if not .Params.categories }}{{ $uncat = $uncat | append . }}{{ end }}
+{{- end }}
 {{- /* 根据文章 categories 数组的顺序推导父子分类 */}}
 {{- $parentOf := dict }}
 {{- range .Site.RegularPages }}
@@ -23,6 +28,11 @@
     {{- end }}
 {{- end }}
 <ul class="category-tree">
+    {{- with site.GetPage "/uncategorized" }}
+    <li>
+        <a href="{{ .Permalink }}">未分类</a> <span class="count">{{ len $uncat }}</span>
+    </li>
+    {{- end }}
     {{- range .Data.Terms.Alphabetical }}
     {{- if not (index $parentOf .Name) }}
     {{- $name := .Name }}{{ $count := .Count }}
