@@ -1,0 +1,37 @@
+{{- define "main" }}
+
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+</header>
+
+{{- $pages := where site.RegularPages "Type" "in" site.Params.mainSections }}
+{{- $paginator := .Paginate $pages }}
+
+<div class="archive-list">
+  {{- range $paginator.Pages.GroupByDate "2006" }}
+  <div class="archive-year">
+    <h2 class="archive-year-header">{{ .Key }}</h2>
+    {{- range .Pages }}
+    <article class="archive-item">
+      <h3 class="archive-item-title">
+        <a href="{{ .Permalink }}">{{ .Title }}</a>
+        {{- if .Draft }}<span class="entry-hint" title="Draft">[草稿]</span>{{ end }}
+      </h3>
+      <div class="archive-item-meta">
+        <span>{{ .Date | time.Format "01-02" }}</span>
+        {{- with .GetTerms "categories" }}
+        · <span>{{ range $i, $t := . }}{{ if $i }} / {{ end }}<a href="{{ $t.Permalink }}">{{ $t.LinkTitle }}</a>{{ end }}</span>
+        {{- end }}
+        {{- with .GetTerms "tags" }}
+        · <span>{{ range $i, $t := . }}{{ if $i }} {{ end }}<a href="{{ $t.Permalink }}">#{{ $t.LinkTitle }}</a>{{ end }}</span>
+        {{- end }}
+      </div>
+    </article>
+    {{- end }}
+  </div>
+  {{- end }}
+</div>
+
+{{- partial "pagination.html" $paginator }}
+
+{{- end }}{{/* end main */ -}}

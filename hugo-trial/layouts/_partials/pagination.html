@@ -1,0 +1,43 @@
+{{- $p := . }}
+{{- $total := $p.TotalPages }}
+{{- $current := $p.PageNumber }}
+{{- if gt $total 1 }}
+{{- $nums := slice $current }}
+{{- $step := 1 }}
+{{- $n := sub $current 1 }}
+{{- range seq 12 }}
+  {{- if ge $n 1 }}
+    {{- $nums = $nums | append $n }}
+    {{- $step = mul $step 2 }}
+    {{- $n = sub $n $step }}
+  {{- end }}
+{{- end }}
+{{- $step = 1 }}
+{{- $n = add $current 1 }}
+{{- range seq 12 }}
+  {{- if le $n $total }}
+    {{- $nums = $nums | append $n }}
+    {{- $step = mul $step 2 }}
+    {{- $n = add $n $step }}
+  {{- end }}
+{{- end }}
+{{- $nums = $nums | append 1 | append $total }}
+{{- $nums = sort (uniq $nums) }}
+<footer class="page-footer">
+  <nav class="pagination">
+    {{- if $p.HasPrev }}
+    <a class="extend prev" rel="prev" title="上一页" aria-label="上一页" href="{{ $p.Prev.URL | absURL }}">«</a>
+    {{- end }}
+    {{- range $nums }}
+    {{- if eq . $current }}
+    <span class="page-number current">{{ . }}</span>
+    {{- else }}
+    <a class="page-number" href="{{ (index $p.Pagers (sub . 1)).URL | absURL }}">{{ . }}</a>
+    {{- end }}
+    {{- end }}
+    {{- if $p.HasNext }}
+    <a class="extend next" rel="next" title="下一页" aria-label="下一页" href="{{ $p.Next.URL | absURL }}">»</a>
+    {{- end }}
+  </nav>
+</footer>
+{{- end }}

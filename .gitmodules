@@ -2,3 +2,6 @@
 	path = themes/next
 	url = git@github.com:CroMarmot/hexo-theme-next.git
 	branch = cmmblog
+[submodule "hugo-trial/themes/PaperMod"]
+	path = hugo-trial/themes/PaperMod
+	url = https://github.com/adityatelange/hugo-PaperMod.git

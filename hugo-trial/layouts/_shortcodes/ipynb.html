@@ -1,0 +1,24 @@
+{{- $src := .Get "src" | default (.Get 0) -}}
+{{- with resources.Get (printf "notebooks/%s" $src) -}}
+{{- $nb := .Content | transform.Unmarshal -}}
+<div class="ipynb">
+{{- range $nb.cells }}
+  {{- if eq .cell_type "markdown" }}
+  <div class="ipynb-markdown">{{ delimit .source "" | markdownify }}</div>
+  {{- else if eq .cell_type "code" }}
+  <div class="ipynb-cell">
+    {{- with .source }}
+    {{- highlight (delimit . "") "python" "" -}}
+    {{- end }}
+    {{- with .outputs }}
+    {{- range . }}
+    {{- with .text }}
+    <div class="ipynb-output"><pre>{{ delimit . "" | htmlEscape }}</pre></div>
+    {{- end }}
+    {{- end }}
+    {{- end }}
+  </div>
+  {{- end }}
+{{- end }}
+</div>
+{{- end -}}

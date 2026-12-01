@@ -1,0 +1,71 @@
+{{- define "main" }}
+
+{{- $type := .Type }}
+{{- $title := .Title }}
+{{- if eq $type "categories" }}{{ $title = "分类" }}{{ else if eq $type "tags" }}{{ $title = "标签" }}{{ end }}
+
+<header class="page-header">
+    <h1>{{ $title }}</h1>
+    <p class="term-summary">共 {{ len .Data.Terms }} 个{{ $title }}</p>
+</header>
+
+{{- if eq $type "categories" }}
+{{- /* 根据文章 categories 数组的顺序推导父子分类 */}}
+{{- $parentOf := dict }}
+{{- range .Site.RegularPages }}
+    {{- $cats := .Params.categories }}
+    {{- if and $cats (gt (len $cats) 1) }}
+        {{- range $i, $c := $cats }}
+            {{- if gt $i 0 }}
+                {{- $parentOf = merge $parentOf (dict $c (index $cats (sub $i 1))) }}
+            {{- end }}
+        {{- end }}
+    {{- end }}
+{{- end }}
+<ul class="category-tree">
+    {{- range .Data.Terms.Alphabetical }}
+    {{- if not (index $parentOf .Name) }}
+    {{- $name := .Name }}{{ $count := .Count }}
+    {{- with site.GetPage (printf "/categories/%s" $name) }}
+    <li>
+        <a href="{{ .Permalink }}">{{ .LinkTitle }}</a> <span class="count">{{ $count }}</span>
+        {{- $hasChild := false }}
+        {{- range $.Data.Terms.Alphabetical }}
+            {{- if eq (index $parentOf .Name) $name }}{{ $hasChild = true }}{{ end }}
+        {{- end }}
+        {{- if $hasChild }}
+        <ul>
+            {{- range $c := $.Data.Terms.Alphabetical }}
+            {{- if eq (index $parentOf $c.Name) $name }}
+            {{- with site.GetPage (printf "/categories/%s" $c.Name) }}
+            <li><a href="{{ .Permalink }}">{{ .LinkTitle }}</a> <span class="count">{{ $c.Count }}</span></li>
+            {{- end }}
+            {{- end }}
+            {{- end }}
+        </ul>
+        {{- end }}
+    </li>
+    {{- end }}
+    {{- end }}
+    {{- end }}
+</ul>
+{{- else }}
+{{- $counts := slice }}
+{{- range .Data.Terms.Alphabetical }}
+    {{- $counts = $counts | append .Count }}
+{{- end }}
+{{- $counts = collections.Reverse (sort (uniq $counts)) }}
+<ul class="terms-tags">
+    {{- range $c := $counts }}
+    {{- range $t := $.Data.Terms.Alphabetical }}
+    {{- if eq $t.Count $c }}
+    {{- with site.GetPage (printf "/tags/%s" $t.Name) }}
+    <li><a href="{{ .Permalink }}">{{ .LinkTitle }} <sup><strong><sup>{{ $t.Count }}</sup></strong></sup></a></li>
+    {{- end }}
+    {{- end }}
+    {{- end }}
+    {{- end }}
+</ul>
+{{- end }}
+
+{{- end }}{{/* end main */ -}}

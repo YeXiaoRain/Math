@@ -1,0 +1,7 @@
+{{- $meta := slice }}
+{{- if not .Date.IsZero }}
+{{- $meta = $meta | append (printf "<span>%s</span>" (.Date | time.Format ":date_long")) }}
+{{- end }}
+{{- $meta = $meta | append (printf "<span>%d 字</span>" .WordCount) }}
+{{- $meta = $meta | append (printf "<span>约 %d 分钟</span>" .ReadingTime) }}
+{{- delimit $meta "&nbsp;·&nbsp;" | safeHTML -}}

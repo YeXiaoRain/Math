@@ -1,0 +1,12 @@
+{{- $meta := slice }}
+{{- if not .Date.IsZero }}
+{{- $meta = $meta | append (printf "<span>%s</span>" (.Date | time.Format ":date_long")) }}
+{{- end }}
+{{- with .GetTerms "categories" }}
+{{- $links := slice }}
+{{- range . }}
+{{- $links = $links | append (printf "<a href=\"%s\">%s</a>" .Permalink .LinkTitle) }}
+{{- end }}
+{{- $meta = $meta | append (printf "<span>%s</span>" (delimit $links " / ")) }}
+{{- end }}
+{{- delimit $meta "&nbsp;·&nbsp;" | safeHTML -}}

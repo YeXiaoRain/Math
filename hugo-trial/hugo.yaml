@@ -1,0 +1,102 @@
+baseURL: "http://192.168.101.10:5000/Math/"
+languageCode: zh-cn
+defaultContentLanguage: zh
+title: "YeXiaoRain's Math"
+theme: PaperMod
+hasCJKLanguage: true
+enableRobotsTXT: true
+enableEmoji: true
+
+pagination:
+  pagerSize: 10
+
+taxonomies:
+  category: categories
+  tag: tags
+
+permalinks:
+  posts: "/:slug/"
+
+mediaTypes:
+  application/atom+xml:
+    suffixes:
+      - xml
+
+outputFormats:
+  ATOM:
+    mediaType: application/atom+xml
+    baseName: atom
+    rel: alternate
+    isPlainText: false
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+    - ATOM
+  section:
+    - HTML
+    - RSS
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block:
+            - ["$$", "$$"]
+            - ["\\[", "\\]"]
+          inline:
+            - ["$", "$"]
+            - ["\\(", "\\)"]
+  highlight:
+    noClasses: false
+    codeFences: true
+    guessSyntax: true
+
+params:
+  env: production
+  description: "数学笔记与手稿"
+  author: "YeXiaoRain"
+  hideAuthor: true
+  defaultTheme: auto
+  ShowReadingTime: false
+  ShowShareButtons: false
+  ShowCodeCopyButtons: true
+  ShowBreadCrumbs: true
+  ShowPostNavLinks: true
+  ShowToc: true
+  TocOpen: false
+  ShowRssButtonInSectionTermList: true
+  disableSpecial1stPost: true
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    includeMatches: true
+    minMatchCharLength: 2
+    keys: ["title", "permalink", "summary", "content"]
+
+menu:
+  main:
+    - identifier: archives
+      name: 归档
+      url: archives/
+      weight: 10
+    - identifier: categories
+      name: 分类
+      url: categories/
+      weight: 20
+    - identifier: tags
+      name: 标签
+      url: tags/
+      weight: 30
+    - identifier: search
+      name: 搜索
+      url: search/
+      weight: 40
+
+disablePathToLower: true

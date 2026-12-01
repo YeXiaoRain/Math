@@ -1,0 +1,88 @@
+<script>
+(function () {
+  var params = new URLSearchParams(window.location.search);
+  var term = (params.get('highlight') || '').trim();
+  if (!term) return;
+
+  var root = document.querySelector('.post-content');
+  if (!root) return;
+
+  var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+    acceptNode: function (node) {
+      if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+      var p = node.parentElement;
+      if (!p || p.closest('script, style, code, pre, mark, mjx-container')) {
+        return NodeFilter.FILTER_REJECT;
+      }
+      return NodeFilter.FILTER_ACCEPT;
+    }
+  });
+
+  var nodes = [];
+  var node;
+  while ((node = walker.nextNode())) nodes.push(node);
+
+  var lower = term.toLowerCase();
+  var first = null;
+
+  nodes.forEach(function (textNode) {
+    var text = textNode.nodeValue;
+    var idx = text.toLowerCase().indexOf(lower);
+    if (idx < 0) return;
+
+    var range = document.createRange();
+    range.setStart(textNode, idx);
+    range.setEnd(textNode, idx + term.length);
+
+    var mark = document.createElement('mark');
+    mark.className = 'search-highlight';
+    try {
+      range.surroundContents(mark);
+      if (!first) first = mark;
+    } catch (e) {
+      /* 跨节点匹配时跳过 */
+    }
+  });
+
+  if (first) first.scrollIntoView({ block: 'center' });
+})();
+</script>
+<script>
+(function () {
+  var aside = document.querySelector('.post-toc-side');
+  if (!aside) return;
+
+  var links = Array.prototype.slice.call(aside.querySelectorAll('a[href^="#"]'));
+  if (!links.length) return;
+
+  var headings = links.map(function (a) {
+    var id = decodeURIComponent(a.getAttribute('href').slice(1));
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if (!headings.length) return;
+
+  var ticking = false;
+
+  function update() {
+    ticking = false;
+    var y = window.scrollY + 120;
+    var current = null;
+    headings.forEach(function (h) {
+      if (h.getBoundingClientRect().top + window.scrollY <= y) current = h;
+    });
+    links.forEach(function (a) {
+      var id = decodeURIComponent(a.getAttribute('href').slice(1));
+      a.classList.toggle('active', !!current && current.id === id);
+    });
+  }
+
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(update);
+    }
+  }, { passive: true });
+
+  update();
+})();
+</script>
