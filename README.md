@@ -8,8 +8,10 @@ yarn
 
 ## local server
 
+局域网访问（含 drafts）：
+
 ```bash
-hexo s
+hexo s --drafts --ip 0.0.0.0
 ```
 
 ## generate static pages

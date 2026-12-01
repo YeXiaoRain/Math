@@ -3,6 +3,7 @@ title: 魔方
 date: 2023-08-31
 categories: 魔方
 tags: [魔方]
+mathjax: true
 ---
 
 # 魔方
