@@ -85,7 +85,7 @@
     {{- if $hasMore }}{{ .Summary }}{{ else }}{{ .Content }}{{ end }}
   </div>
   {{- if $hasMore }}
-  <p class="entry-more"><a href="{{ .Permalink }}">阅读全文 »</a></p>
+  <p class="entry-more"><a href="{{ .RelPermalink }}">阅读全文 »</a></p>
   {{- end }}
   {{- end }}
   {{- if not (.Param "hideMeta") }}
@@ -97,7 +97,7 @@
     {{- end }}
   </footer>
   {{- end }}
-  <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ .Permalink }}"></a>
+  <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ .RelPermalink }}"></a>
 </article>
 {{- end }}
 

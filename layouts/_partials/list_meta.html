@@ -5,14 +5,14 @@
 {{- with .GetTerms "categories" }}
 {{- $links := slice }}
 {{- range . }}
-{{- $links = $links | append (printf "<a href=\"%s\">%s</a>" .Permalink .LinkTitle) }}
+{{- $links = $links | append (printf "<a href=\"%s\">%s</a>" .RelPermalink .LinkTitle) }}
 {{- end }}
 {{- $meta = $meta | append (printf "<span>%s</span>" (delimit $links " / ")) }}
 {{- end }}
 {{- with .GetTerms "tags" }}
 {{- $links := slice }}
 {{- range . }}
-{{- $links = $links | append (printf "<a href=\"%s\">#%s</a>" .Permalink .LinkTitle) }}
+{{- $links = $links | append (printf "<a href=\"%s\">#%s</a>" .RelPermalink .LinkTitle) }}
 {{- end }}
 {{- $meta = $meta | append (printf "<span>%s</span>" (delimit $links " ")) }}
 {{- end }}

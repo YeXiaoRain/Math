@@ -30,7 +30,7 @@
 <ul class="category-tree">
     {{- with site.GetPage "/uncategorized" }}
     <li>
-        <a href="{{ .Permalink }}">未分类</a> <span class="count">{{ len $uncat }}</span>
+        <a href="{{ .RelPermalink }}">未分类</a> <span class="count">{{ len $uncat }}</span>
     </li>
     {{- end }}
     {{- range .Data.Terms.Alphabetical }}
@@ -38,7 +38,7 @@
     {{- $name := .Name }}{{ $count := .Count }}
     {{- with site.GetPage (printf "/categories/%s" $name) }}
     <li>
-        <a href="{{ .Permalink }}">{{ .LinkTitle }}</a> <span class="count">{{ $count }}</span>
+        <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a> <span class="count">{{ $count }}</span>
         {{- $hasChild := false }}
         {{- range $.Data.Terms.Alphabetical }}
             {{- if eq (index $parentOf .Name) $name }}{{ $hasChild = true }}{{ end }}
@@ -48,7 +48,7 @@
             {{- range $c := $.Data.Terms.Alphabetical }}
             {{- if eq (index $parentOf $c.Name) $name }}
             {{- with site.GetPage (printf "/categories/%s" $c.Name) }}
-            <li><a href="{{ .Permalink }}">{{ .LinkTitle }}</a> <span class="count">{{ $c.Count }}</span></li>
+            <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a> <span class="count">{{ $c.Count }}</span></li>
             {{- end }}
             {{- end }}
             {{- end }}
@@ -70,7 +70,7 @@
     {{- range $t := $.Data.Terms.Alphabetical }}
     {{- if eq $t.Count $c }}
     {{- with site.GetPage (printf "/tags/%s" $t.Name) }}
-    <li><a href="{{ .Permalink }}">{{ .LinkTitle }} <sup><strong><sup>{{ $t.Count }}</sup></strong></sup></a></li>
+    <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }} <sup><strong><sup>{{ $t.Count }}</sup></strong></sup></a></li>
     {{- end }}
     {{- end }}
     {{- end }}

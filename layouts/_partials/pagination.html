@@ -26,17 +26,17 @@
 <footer class="page-footer">
   <nav class="pagination">
     {{- if $p.HasPrev }}
-    <a class="extend prev" rel="prev" title="上一页" aria-label="上一页" href="{{ $p.Prev.URL | absURL }}">«</a>
+    <a class="extend prev" rel="prev" title="上一页" aria-label="上一页" href="{{ $p.Prev.URL }}">«</a>
     {{- end }}
     {{- range $nums }}
     {{- if eq . $current }}
     <span class="page-number current">{{ . }}</span>
     {{- else }}
-    <a class="page-number" href="{{ (index $p.Pagers (sub . 1)).URL | absURL }}">{{ . }}</a>
+    <a class="page-number" href="{{ (index $p.Pagers (sub . 1)).URL }}">{{ . }}</a>
     {{- end }}
     {{- end }}
     {{- if $p.HasNext }}
-    <a class="extend next" rel="next" title="下一页" aria-label="下一页" href="{{ $p.Next.URL | absURL }}">»</a>
+    <a class="extend next" rel="next" title="下一页" aria-label="下一页" href="{{ $p.Next.URL }}">»</a>
     {{- end }}
   </nav>
 </footer>
