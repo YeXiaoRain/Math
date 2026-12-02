@@ -813,7 +813,7 @@ $\displaystyle f(x)=\frac{1}{2^{v/2}\Gamma(v/2)}x^{v/2-1}e^{-x/2}, x\ge 0$
 - 缺点：比其它参数检验统计效果差
 - 卡方分布与正态分布之间的关联：$X\sim N(0,1)$，那么$X^2\sim \chi^2(1)$
 
-![卡方分布](../img/external/the_probability_lifesaver-1.png)
+![卡方分布](../../img/external/the_probability_lifesaver-1.png)
 
 ---
 
