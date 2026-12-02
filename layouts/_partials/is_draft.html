@@ -1,0 +1,5 @@
+{{- /* 草稿由所在目录决定：content/drafts 下即草稿 */ -}}
+{{- $path := "" -}}
+{{- with .File }}{{ $path = .Filename }}{{ end -}}
+{{- $path = replace $path "\\" "/" -}}
+{{- return (strings.Contains $path "/content/drafts/") -}}
