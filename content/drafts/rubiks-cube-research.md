@@ -1,7 +1,6 @@
 ---
 title: 3 阶魔方「从零求解」补完
 date: 2026-12-01
-draft: true
 mathjax: true
 ---
 

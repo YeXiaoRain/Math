@@ -1,0 +1,11 @@
+# 生产环境：不挂载 content/drafts，草稿由所在目录决定，不进构建
+module:
+  mounts:
+    - source: content/posts
+      target: content
+    - source: content/archives
+      target: content/archives
+    - source: content/uncategorized
+      target: content/uncategorized
+    - source: content/search.md
+      target: content/search.md

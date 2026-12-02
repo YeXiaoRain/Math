@@ -5,7 +5,6 @@ categories:
 - 测试
 tags:
 - ipynb
-draft: true
 ---
 
 下面这个 notebook 由 Hugo 构建时直接从 `.ipynb` 的 JSON 解析渲染：

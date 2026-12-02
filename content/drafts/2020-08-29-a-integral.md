@@ -5,7 +5,6 @@ categories:
 - 数学分析
 tags:
 - \integral
-draft: true
 ---
 
 # 题目 & 解答
