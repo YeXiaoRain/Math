@@ -12,8 +12,25 @@
     {{- end }}
     {{- with .outputs }}
     {{- range . }}
+    {{- $img := "" }}
+    {{- with .data }}
+    {{- $data := . }}
+    {{- range $mime := (slice "image/png" "image/jpeg" "image/gif" "image/svg+xml") }}
+      {{- if not $img }}
+      {{- with index $data $mime }}
+        {{- $b64 := . }}
+        {{- if reflect.IsSlice . }}{{ $b64 = delimit . "" }}{{ end }}
+        {{- $img = printf "data:%s;base64,%s" $mime $b64 }}
+      {{- end }}
+      {{- end }}
+    {{- end }}
+    {{- end }}
+    {{- if $img }}
+    <div class="ipynb-output"><img class="ipynb-image" src="{{ $img | safeURL }}" alt="notebook image output"></div>
+    {{- else }}
     {{- with .text }}
     <div class="ipynb-output"><pre>{{ delimit . "" | htmlEscape }}</pre></div>
+    {{- end }}
     {{- end }}
     {{- end }}
     {{- end }}

@@ -4,7 +4,7 @@ date: 2020-08-29 01:28:19
 categories:
 - 数学分析
 tags:
-- \integral
+- 积分
 ---
 
 # 题目 & 解答

@@ -16,4 +16,5 @@ tags:
 - Markdown 单元格按 Markdown 渲染，公式交给 MathJax
 - Code 单元格使用 Chroma 的 python 高亮
 - `text` 类型的输出以等宽块展示
+- 图片输出（`image/png` 等）以内嵌图片展示
 - 源文件位于 `assets/notebooks/ipynb-test.ipynb`
