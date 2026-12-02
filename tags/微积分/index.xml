@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>微积分 on YeXiaoRain's Math</title><link>https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/</link><description>Recent content in 微积分 on YeXiaoRain's Math</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Mon, 31 Mar 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/index.xml" rel="self" type="application/rss+xml"/><item><title>Walter Rudin 数学分析原理 11 Lebesgue理论</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_11/</link><pubDate>Mon, 31 Mar 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_11/</guid><description>&lt;h2 id="lebesgue理论-the-lebesgue-theory"&gt;Lebesgue理论 the lebesgue theory&lt;/h2&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>微积分 on YeXiaoRain's Math</title><link>https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/</link><description>Recent content in 微积分 on YeXiaoRain's Math</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Mon, 31 Mar 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://yexiaorain.github.io/Math/tags/%E5%BE%AE%E7%A7%AF%E5%88%86/index.xml" rel="self" type="application/rss+xml"/><item><title>Walter Rudin 数学分析原理 11 Lebesgue理论</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/11/</link><pubDate>Mon, 31 Mar 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/11/</guid><description>&lt;h2 id="lebesgue理论-the-lebesgue-theory"&gt;Lebesgue理论 the lebesgue theory&lt;/h2&gt;
 &lt;p&gt;在相当广泛的条件下证明某些关键定理，只有若干主干清醒做了简略的证明&lt;/p&gt;
 &lt;h3 id="集函数-set-functions"&gt;集函数 set functions&lt;/h3&gt;
 &lt;p&gt;如果A与B是任意两个集，我们把满足$x\in A,x\not \in B$的一切$x$的集合记作$A-B$, 这并不意味$B\subset A$, 用0表示空集，如果$A\cap B=0$就说A与B不相交交&lt;/p&gt;
@@ -22,7 +22,7 @@
 &lt;li&gt;则对可列无穷交封闭&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 10 微分形式的积分</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_10/</link><pubDate>Mon, 24 Mar 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_10/</guid><description>&lt;h2 id="微分形式的积分-integration-of-differential-forms"&gt;微分形式的积分 integration of differential forms&lt;/h2&gt;
+&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 10 微分形式的积分</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/10/</link><pubDate>Mon, 24 Mar 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/10/</guid><description>&lt;h2 id="微分形式的积分-integration-of-differential-forms"&gt;微分形式的积分 integration of differential forms&lt;/h2&gt;
 &lt;p&gt;本章致力于积分理论中的欧几里得空间 的几何紧密相关的各方面，&lt;/p&gt;
 &lt;h3 id="积分-integration"&gt;积分 integration&lt;/h3&gt;
 &lt;p&gt;10.1 定义设$I^k$是$R^k$中的k-方格, 它由满足 $a_i \le x_i \le b_i$的一切, $x=(x_1,\cdots,x_k)$组成&lt;/p&gt;
@@ -37,7 +37,7 @@
 &lt;li&gt;因此重复这样能得到$I^j$上的连续函数&lt;/li&gt;
 &lt;li&gt;$f_{j-1}$是$f_j$关于$x_j$在$[a_j,b_j]上的积分$ 这样$k$步以后, 得到一个数$f_0$, 我们就把这个数叫做$f$在$I^k$上的积分，并写成下面这种形式$\int_{I^k} f(x) dx$或 $\int_{I^k}f$&lt;/li&gt;
 &lt;li&gt;感觉上可能与积分的顺序有关， 用$L(f)$表示一个顺序的积分结果$L'(f)$表示另一个顺序的积分结果&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 9 多元函数</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_9/</link><pubDate>Mon, 17 Mar 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_9/</guid><description>&lt;h2 id="多元函数-functions-of-several-variables"&gt;多元函数 functions of several variables&lt;/h2&gt;
+&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 9 多元函数</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/9/</link><pubDate>Mon, 17 Mar 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/9/</guid><description>&lt;h2 id="多元函数-functions-of-several-variables"&gt;多元函数 functions of several variables&lt;/h2&gt;
 &lt;p&gt;主要讨论 euclidean n-space $R^n$ 中&lt;/p&gt;
 &lt;h3 id="线性变换-linear-transformations"&gt;线性变换 linear transformations&lt;/h3&gt;
 &lt;p&gt;9.1&lt;/p&gt;
@@ -52,7 +52,7 @@
 &lt;li&gt;空间X 含有由r个向量，组成无关集，不含r+1个向量的无关集，X是r维， dim X = r&lt;/li&gt;
 &lt;li&gt;X的一个无关子集 能 span X,那么 这个子集称作一个基&lt;/li&gt;
 &lt;li&gt;{$e_1,\dots,e_{n}$称作$\mathbb{R}^n$的标准基 standard basis&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 8 一些特殊函数</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_8/</link><pubDate>Mon, 10 Mar 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_8/</guid><description>&lt;h2 id="一些特殊函数-some-special-functions"&gt;一些特殊函数 some special functions&lt;/h2&gt;
+&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 8 一些特殊函数</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/8/</link><pubDate>Mon, 10 Mar 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/8/</guid><description>&lt;h2 id="一些特殊函数-some-special-functions"&gt;一些特殊函数 some special functions&lt;/h2&gt;
 &lt;h3 id="幂级数-power-series"&gt;幂级数 power series&lt;/h3&gt;
 &lt;p&gt;$f(x)=\sum_{n=0}^{\infty}c_n x^n$， 在0点展开&lt;/p&gt;
 &lt;p&gt;更一般 $f(x)=\sum_{n=0}^{\infty}c_n (x-a)^n$ 在a点展开&lt;/p&gt;
@@ -91,7 +91,7 @@
 &lt;/li&gt;
 &lt;li&gt;补充 在一个端点 例如x=R 如果也收敛，那么也连续&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;这类的东西好想画2x2的方格，每次都是“冂”形状的证明路径&lt;/p&gt;</description></item><item><title>Walter Rudin 数学分析原理 7 函数序列与函数项极限</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_7/</link><pubDate>Mon, 03 Mar 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_7/</guid><description>&lt;h2 id="函数序列与函数项级数-sequences-and-series-of-functions"&gt;函数序列与函数项级数 sequences and series of functions&lt;/h2&gt;
+&lt;p&gt;这类的东西好想画2x2的方格，每次都是“冂”形状的证明路径&lt;/p&gt;</description></item><item><title>Walter Rudin 数学分析原理 7 函数序列与函数项极限</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/7/</link><pubDate>Mon, 03 Mar 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/7/</guid><description>&lt;h2 id="函数序列与函数项级数-sequences-and-series-of-functions"&gt;函数序列与函数项级数 sequences and series of functions&lt;/h2&gt;
 &lt;p&gt;这一章里 只限于讨论复值函数。&lt;/p&gt;
 &lt;p&gt;注意力：调换两个极限过程时出现的若干问题（when limit processes are interchanged）&lt;/p&gt;
 &lt;h3 id="主要问题的讨论-discussion-of-main-problem"&gt;主要问题的讨论 discussion of main problem&lt;/h3&gt;
@@ -111,7 +111,7 @@
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 6 Riemann-Stieltjes积分</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_6/</link><pubDate>Mon, 24 Feb 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_6/</guid><description>&lt;h2 id="riemann-stieltjes-积分integral"&gt;Riemann-Stieltjes 积分integral&lt;/h2&gt;
+&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 6 Riemann-Stieltjes积分</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/6/</link><pubDate>Mon, 24 Feb 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/6/</guid><description>&lt;h2 id="riemann-stieltjes-积分integral"&gt;Riemann-Stieltjes 积分integral&lt;/h2&gt;
 &lt;p&gt;先讨论区间上实值函数的积分，&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;后面推广到区间上的复值和向量值函数的积分&lt;/li&gt;
@@ -144,7 +144,7 @@
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 5 微分法</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_5/</link><pubDate>Mon, 17 Feb 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_5/</guid><description>&lt;h2 id="微分法-differentiation"&gt;微分法 differentiation&lt;/h2&gt;
+&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 5 微分法</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/5/</link><pubDate>Mon, 17 Feb 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/5/</guid><description>&lt;h2 id="微分法-differentiation"&gt;微分法 differentiation&lt;/h2&gt;
 &lt;h3 id="实函数中的导数-the-derivative-of-a-real-function"&gt;实函数中的导数 the derivative of a real function&lt;/h3&gt;
 &lt;p&gt;5.1 Let f be defined (and real-valued) on &lt;code&gt;[a,b]&lt;/code&gt;, For any x in &lt;code&gt;[a,b]&lt;/code&gt; form the quotient&lt;/p&gt;
 &lt;ul&gt;
@@ -152,7 +152,7 @@
 &lt;li&gt;define: $f'(x)=\lim_{t\to x} \phi(t)$ 需要右侧存在， called the derivative导函数 of f&lt;/li&gt;
 &lt;li&gt;如果 $f'(x)$ 在点x定义, 称f is differentiable at x, 如果 逐点 differentiable, 则称E上 differentiable&lt;/li&gt;
 &lt;li&gt;类似的，可以在点讨论 导函数左右极限，可以引出左导数右导数&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 4 连续性</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_4/</link><pubDate>Mon, 10 Feb 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_4/</guid><description>&lt;h2 id="连续性-continuity"&gt;连续性 continuity&lt;/h2&gt;
+&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 4 连续性</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/4/</link><pubDate>Mon, 10 Feb 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/4/</guid><description>&lt;h2 id="连续性-continuity"&gt;连续性 continuity&lt;/h2&gt;
 &lt;h3 id="函数的极限-limit-of-functions"&gt;函数的极限 limit of functions&lt;/h3&gt;
 &lt;p&gt;4.1 X,Y是度量空间, $E\subset X$,f maps E into Y，p是E的极限点. We write $f(x) \to q$ as $x \to p$, or&lt;/p&gt;
 &lt;ul&gt;
@@ -160,24 +160,24 @@
 &lt;li&gt;这里是 可以在度量空间X通过控制p的距离（邻域）$0&lt;d_X(x,p) &lt; \delta$，来控制在度量空间Y中$d_Y(f(x),q) &lt; \epsilon$的距离&lt;/li&gt;
 &lt;li&gt;注意1: $p\in X$ 不一定$p\in E$,&lt;/li&gt;
 &lt;li&gt;注意2: 关注的是邻域 不含中心点的 $0 &lt; d_X(x,p)$, 所以 $f(p)\neq \lim_{x\to p}f(x)$ 也是可能的&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 3 数列与级数</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_3/</link><pubDate>Mon, 03 Feb 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_3/</guid><description>&lt;h2 id="数列与级数-numerical-sequences-and-series"&gt;数列与级数 numerical sequences and series&lt;/h2&gt;
+&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 3 数列与级数</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/3/</link><pubDate>Mon, 03 Feb 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/3/</guid><description>&lt;h2 id="数列与级数-numerical-sequences-and-series"&gt;数列与级数 numerical sequences and series&lt;/h2&gt;
 &lt;h3 id="收敛序列-convergent-sequences"&gt;收敛序列 convergent sequences&lt;/h3&gt;
 &lt;p&gt;3.1 数列收敛converge，能找到p，对于任意给定距离需求，可以通过N来控制 $|a_{n&gt;N}-p|&lt;$距离需求&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;否则 diverge&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 2 基础拓扑</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_2/</link><pubDate>Mon, 27 Jan 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_2/</guid><description>&lt;h2 id="基础拓扑-basic-topology"&gt;基础拓扑 Basic topology&lt;/h2&gt;
+&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 2 基础拓扑</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/2/</link><pubDate>Mon, 27 Jan 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/2/</guid><description>&lt;h2 id="基础拓扑-basic-topology"&gt;基础拓扑 Basic topology&lt;/h2&gt;
 &lt;h3 id="有限集可数集和不可数集"&gt;有限集、可数集和不可数集&lt;/h3&gt;
 &lt;p&gt;2.1 A,B 都是 sets, A中x和B中一个元素关联associated, f(x)表示，f is said to be a function from A to B(or mapping of A into B).&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;the set A is called the &lt;code&gt;domain&lt;/code&gt; of f(we also say f is defined on A)&lt;/li&gt;
 &lt;li&gt;and the elements f(x) are called the values of f. the set of all values of f is called the &lt;code&gt;range&lt;/code&gt; of f&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 1 实数系与复数系</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_1/</link><pubDate>Mon, 20 Jan 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis_1/</guid><description>&lt;p&gt;isbn&lt;/p&gt;
+&lt;/ul&gt;</description></item><item><title>Walter Rudin 数学分析原理 1 实数系与复数系</title><link>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/1/</link><pubDate>Mon, 20 Jan 2025 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/Principles_of_Mathematical_Analysis/1/</guid><description>&lt;p&gt;isbn&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;中文 9787111134176&lt;/li&gt;
 &lt;li&gt;英文 9787111619543&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id="前言"&gt;前言&lt;/h2&gt;
-&lt;p&gt;受众：数学专业高年级，或一年级研究生&lt;/p&gt;</description></item><item><title>普林斯顿 数学分析读本</title><link>https://yexiaorain.github.io/Math/the_real_analysis_lifesaver/</link><pubDate>Fri, 20 Dec 2024 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/the_real_analysis_lifesaver/</guid><description>&lt;p&gt;isbn 9787115543844&lt;/p&gt;
+&lt;p&gt;受众：数学专业高年级，或一年级研究生&lt;/p&gt;</description></item><item><title>普林斯顿 数学分析读本</title><link>https://yexiaorain.github.io/Math/lifesaver/real_analysis/</link><pubDate>Fri, 20 Dec 2024 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/lifesaver/real_analysis/</guid><description>&lt;p&gt;isbn 9787115543844&lt;/p&gt;
 &lt;p&gt;这英文是 real analysis, 后缀是 all the tools you need to understand proofs&lt;/p&gt;
-&lt;p&gt;据说有视频课 calclifesaver.com&lt;/p&gt;</description></item><item><title>普林斯顿 微积分读本</title><link>https://yexiaorain.github.io/Math/the_calculus_lifesaver/</link><pubDate>Fri, 20 Dec 2024 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/the_calculus_lifesaver/</guid><description>&lt;p&gt;isbn 978711543559&lt;/p&gt;
+&lt;p&gt;据说有视频课 calclifesaver.com&lt;/p&gt;</description></item><item><title>普林斯顿 微积分读本</title><link>https://yexiaorain.github.io/Math/lifesaver/calculus/</link><pubDate>Fri, 20 Dec 2024 00:00:00 +0000</pubDate><guid>https://yexiaorain.github.io/Math/lifesaver/calculus/</guid><description>&lt;p&gt;isbn 978711543559&lt;/p&gt;
 &lt;p&gt;据说有视频课 calclifesaver.com&lt;/p&gt;</description></item></channel></rss>
